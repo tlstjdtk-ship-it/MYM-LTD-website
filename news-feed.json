@@ -1,22 +1,70 @@
 {
-  "updated_at_utc": "2026-12-02T13:45:45.656090Z",
+  "updated_at_utc": "2026-12-03T16:26:58.774949Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T13:21:30Z",
+      "published_at": "2026-12-03T14:48:20Z",
       "image": null,
-      "score": 35.95
+      "score": 35.79
+    },
+    {
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T14:43:28Z",
+      "image": null,
+      "score": 35.78
+    },
+    {
+      "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T11:37:51Z",
+      "image": null,
+      "score": 35.4
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T09:16:06Z",
+      "image": null,
+      "score": 35.1
+    },
+    {
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "source": "CNBC",
+      "published_at": "2026-12-02T22:41:51Z",
+      "image": null,
+      "score": 33.78
+    },
+    {
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "source": "CNBC",
+      "published_at": "2026-12-02T21:04:02Z",
+      "image": null,
+      "score": 33.58
+    },
+    {
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "source": "CNBC",
+      "published_at": "2026-12-02T20:08:44Z",
+      "image": null,
+      "score": 33.46
     },
     {
       "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T12:30:11Z",
+      "published_at": "2026-12-02T17:48:47Z",
       "image": null,
-      "score": 35.84
+      "score": 33.17
     },
     {
       "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
@@ -24,15 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-02T04:20:11Z",
       "image": null,
-      "score": 34.82
-    },
-    {
-      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "source": "CNBC",
-      "published_at": "2026-12-02T04:12:42Z",
-      "image": null,
-      "score": 34.81
+      "score": 31.49
     },
     {
       "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
@@ -40,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T23:53:46Z",
       "image": null,
-      "score": 34.27
+      "score": 30.93
     },
     {
       "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
@@ -48,47 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T21:33:05Z",
       "image": null,
-      "score": 33.97
-    },
-    {
-      "title": "Salesforce options are doing something unusual ahead of earnings",
-      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T19:15:14Z",
-      "image": null,
-      "score": 33.69
-    },
-    {
-      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T18:16:10Z",
-      "image": null,
-      "score": 33.56
-    },
-    {
-      "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T13:53:07Z",
-      "image": null,
-      "score": 33.02
-    },
-    {
-      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T13:12:22Z",
-      "image": null,
-      "score": 32.93
-    },
-    {
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T02:39:40Z",
-      "image": null,
-      "score": 31.61
+      "score": 30.64
     },
     {
       "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
@@ -96,95 +96,103 @@
       "source": "CNBC",
       "published_at": "2026-11-30T17:37:30Z",
       "image": null,
-      "score": 30.48
-    },
-    {
-      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-      "source": "CNBC",
-      "published_at": "2026-11-30T16:01:13Z",
-      "image": null,
-      "score": 30.28
-    },
-    {
-      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-      "source": "CNBC",
-      "published_at": "2026-11-30T11:54:51Z",
-      "image": null,
       "score": 30.0
     },
     {
-      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "title": "AI, quantum computing and encryption security explained",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
       "source": "CNBC",
-      "published_at": "2026-11-30T07:20:26Z",
+      "published_at": "2026-12-03T15:59:54Z",
       "image": null,
-      "score": 30.0
+      "score": 15.94
     },
     {
-      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-      "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-02T13:40:00Z",
-      "image": "https://images.mktw.net/im-69312383",
-      "score": 15.99
-    },
-    {
-      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T13:30:34Z",
+      "published_at": "2026-12-03T15:00:11Z",
       "image": null,
-      "score": 15.97
+      "score": 15.82
     },
     {
-      "title": "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.",
-      "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-02T13:27:00Z",
-      "image": "https://images.mktw.net/im-75798975",
-      "score": 15.96
-    },
-    {
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T13:23:36Z",
+      "published_at": "2026-12-03T14:13:57Z",
       "image": null,
-      "score": 15.95
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC",
-      "published_at": "2026-12-02T13:11:42Z",
-      "image": null,
-      "score": 15.93
-    },
-    {
-      "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-      "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-02T11:31:00Z",
-      "image": "https://images.mktw.net/im-24011456",
       "score": 15.72
     },
     {
-      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-      "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T06:43:32Z",
+      "published_at": "2026-12-03T14:05:32Z",
       "image": null,
-      "score": 15.12
+      "score": 15.71
     },
     {
-      "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-      "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+      "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
       "source": "CNBC",
-      "published_at": "2026-12-02T06:00:01Z",
+      "published_at": "2026-12-03T14:00:01Z",
       "image": null,
-      "score": 15.03
+      "score": 15.69
+    },
+    {
+      "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T13:40:08Z",
+      "image": null,
+      "score": 15.65
+    },
+    {
+      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+      "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T13:22:17Z",
+      "image": null,
+      "score": 15.62
+    },
+    {
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T12:00:01Z",
+      "image": null,
+      "score": 15.44
+    },
+    {
+      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T05:47:02Z",
+      "image": null,
+      "score": 14.67
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC",
+      "published_at": "2026-12-03T02:44:30Z",
+      "image": null,
+      "score": 14.29
+    },
+    {
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "source": "CNBC",
+      "published_at": "2026-12-02T21:28:43Z",
+      "image": null,
+      "score": 13.63
+    },
+    {
+      "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+      "source": "CNBC",
+      "published_at": "2026-12-02T21:05:01Z",
+      "image": null,
+      "score": 13.58
     },
     {
       "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
@@ -192,15 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-02T00:42:10Z",
       "image": null,
-      "score": 14.37
-    },
-    {
-      "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-      "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T23:49:38Z",
-      "image": null,
-      "score": 14.26
+      "score": 11.03
     },
     {
       "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -208,15 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T23:04:20Z",
       "image": null,
-      "score": 14.16
-    },
-    {
-      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T19:57:38Z",
-      "image": null,
-      "score": 13.77
+      "score": 10.83
     },
     {
       "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
@@ -224,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T19:11:39Z",
       "image": null,
-      "score": 13.68
+      "score": 10.34
     },
     {
       "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
@@ -232,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T18:37:32Z",
       "image": null,
-      "score": 13.61
+      "score": 10.27
     },
     {
       "title": "Amazon releases open-weight AI model as potential China crackdown looms",
@@ -240,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T17:45:01Z",
       "image": null,
-      "score": 13.5
+      "score": 10.16
     },
     {
       "title": "Gen Z is more likely to bet on sports than invest, poll finds",
@@ -248,7 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T17:09:44Z",
       "image": null,
-      "score": 13.42
+      "score": 10.09
     },
     {
       "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
@@ -256,39 +248,7 @@
       "source": "CNBC",
       "published_at": "2026-12-01T13:19:09Z",
       "image": null,
-      "score": 12.94
-    },
-    {
-      "title": "Investors await Huang's hearing with stock futures cautiously higher",
-      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T12:22:21Z",
-      "image": null,
-      "score": 12.83
-    },
-    {
-      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "source": "CNBC",
-      "published_at": "2026-12-01T06:00:01Z",
-      "image": null,
-      "score": 12.03
-    },
-    {
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "source": "CNBC",
-      "published_at": "2026-11-30T23:39:36Z",
-      "image": null,
-      "score": 11.24
-    },
-    {
-      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "source": "CNBC",
-      "published_at": "2026-11-30T21:16:20Z",
-      "image": null,
-      "score": 10.94
+      "score": 10.0
     }
   ]
 }
