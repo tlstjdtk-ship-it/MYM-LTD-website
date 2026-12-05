@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-05T08:55:53.714692Z",
+  "updated_at_utc": "2026-12-05T17:52:43.398203Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-      "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-05T03:07:00Z",
-      "image": "https://images.mktw.net/im-97498503",
-      "score": 35.27
+      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "source": "CNBC",
+      "published_at": "2026-12-05T13:52:30Z",
+      "image": null,
+      "score": 35.5
     },
     {
       "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
@@ -16,23 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-05T00:09:30Z",
       "image": null,
-      "score": 34.9
-    },
-    {
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-04T23:38:00Z",
-      "image": "https://images.mktw.net/im-54949922",
-      "score": 34.84
-    },
-    {
-      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-04T23:08:00Z",
-      "image": "https://images.mktw.net/im-02343593",
-      "score": 34.78
+      "score": 33.78
     },
     {
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -40,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T22:49:18Z",
       "image": null,
-      "score": 34.74
+      "score": 33.62
     },
     {
       "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
@@ -48,15 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T22:51:45Z",
       "image": null,
-      "score": 34.74
-    },
-    {
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "source": "CNBC",
-      "published_at": "2026-12-04T15:52:20Z",
-      "image": null,
-      "score": 33.87
+      "score": 33.62
     },
     {
       "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
@@ -64,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T15:19:13Z",
       "image": null,
-      "score": 33.8
+      "score": 32.68
     },
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -72,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T13:39:52Z",
       "image": null,
-      "score": 33.59
+      "score": 32.47
     },
     {
       "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
@@ -80,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T12:26:31Z",
       "image": null,
-      "score": 33.44
+      "score": 32.32
     },
     {
       "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
@@ -88,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T01:49:17Z",
       "image": null,
-      "score": 32.11
+      "score": 30.99
     },
     {
       "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
@@ -96,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-03T23:53:46Z",
       "image": null,
-      "score": 31.87
+      "score": 30.75
     },
     {
       "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
@@ -104,7 +80,63 @@
       "source": "CNBC",
       "published_at": "2026-12-03T22:08:09Z",
       "image": null,
-      "score": 31.65
+      "score": 30.53
+    },
+    {
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC",
+      "published_at": "2026-12-05T15:23:35Z",
+      "image": null,
+      "score": 15.69
+    },
+    {
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "source": "CNBC",
+      "published_at": "2026-12-05T14:00:01Z",
+      "image": null,
+      "score": 15.52
+    },
+    {
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-05T13:31:00Z",
+      "image": "https://images.mktw.net/im-72859017",
+      "score": 15.45
+    },
+    {
+      "title": "How to invest your retirement account like Warren Buffett",
+      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-05T13:14:00Z",
+      "image": "https://images.mktw.net/im-80904107",
+      "score": 15.42
+    },
+    {
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-05T13:14:00Z",
+      "image": "https://images.mktw.net/im-56272566",
+      "score": 15.42
+    },
+    {
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "source": "CNBC",
+      "published_at": "2026-12-05T13:00:01Z",
+      "image": null,
+      "score": 15.39
+    },
+    {
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "source": "CNBC",
+      "published_at": "2026-12-05T12:00:01Z",
+      "image": null,
+      "score": 15.27
     },
     {
       "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
@@ -112,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-05T06:00:01Z",
       "image": null,
-      "score": 15.63
+      "score": 14.52
     },
     {
       "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
@@ -120,15 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-05T06:00:01Z",
       "image": null,
-      "score": 15.63
-    },
-    {
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-05T02:02:00Z",
-      "image": "https://images.mktw.net/im-88911176",
-      "score": 15.14
+      "score": 14.52
     },
     {
       "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
@@ -136,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T22:04:37Z",
       "image": null,
-      "score": 14.64
+      "score": 13.52
     },
     {
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
@@ -144,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T21:42:58Z",
       "image": null,
-      "score": 14.6
+      "score": 13.48
     },
     {
       "title": "Business leaders warn AI boom could be leaving Black Americans behind",
@@ -152,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T21:24:04Z",
       "image": null,
-      "score": 14.56
+      "score": 13.44
     },
     {
       "title": "10-year Treasury yield slides after unexpected November decline in jobs",
@@ -160,15 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T21:11:46Z",
       "image": null,
-      "score": 14.53
-    },
-    {
-      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-      "source": "CNBC",
-      "published_at": "2026-12-04T21:05:59Z",
-      "image": null,
-      "score": 14.52
+      "score": 13.41
     },
     {
       "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -176,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T20:52:36Z",
       "image": null,
-      "score": 14.49
+      "score": 13.37
     },
     {
       "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
@@ -184,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T20:13:14Z",
       "image": null,
-      "score": 14.41
+      "score": 13.29
     },
     {
       "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
@@ -192,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T19:49:21Z",
       "image": null,
-      "score": 14.36
+      "score": 13.24
     },
     {
       "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
@@ -200,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T19:28:52Z",
       "image": null,
-      "score": 14.32
+      "score": 13.2
     },
     {
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -208,15 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T13:57:27Z",
       "image": null,
-      "score": 13.63
-    },
-    {
-      "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "source": "CNBC",
-      "published_at": "2026-12-04T13:58:13Z",
-      "image": null,
-      "score": 13.63
+      "score": 12.51
     },
     {
       "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
@@ -224,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-04T12:21:01Z",
       "image": null,
-      "score": 13.43
+      "score": 12.31
     },
     {
       "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
@@ -232,31 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-03T21:37:14Z",
       "image": null,
-      "score": 11.59
-    },
-    {
-      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-      "source": "CNBC",
-      "published_at": "2026-12-03T20:55:47Z",
-      "image": null,
-      "score": 11.5
-    },
-    {
-      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-      "source": "CNBC",
-      "published_at": "2026-12-03T20:11:59Z",
-      "image": null,
-      "score": 11.41
-    },
-    {
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "source": "CNBC",
-      "published_at": "2026-12-03T19:55:57Z",
-      "image": null,
-      "score": 11.38
+      "score": 10.47
     }
   ]
 }
