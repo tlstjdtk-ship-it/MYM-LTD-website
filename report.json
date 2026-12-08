@@ -1,133 +1,133 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-05 04:23",
-  "as_of": "2026-12-04",
+  "updated_at_utc": "2026-12-08 08:13",
+  "as_of": "2026-12-07",
   "instruments": [
     {
       "symbol": "SPY",
       "name": "S&P 500 ETF",
-      "close": 728.08,
-      "change_pct": -1.5,
+      "close": 721.14,
+      "change_pct": -0.95,
       "above_ma20": false,
       "above_ma50": false
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq 100 ETF",
-      "close": 654.41,
-      "change_pct": -2.64,
+      "close": 644.16,
+      "change_pct": -1.57,
       "above_ma20": false,
       "above_ma50": false
     },
     {
       "symbol": "DIA",
       "name": "Dow ETF",
-      "close": 507.56,
-      "change_pct": -0.81,
+      "close": 504.42,
+      "change_pct": -0.62,
       "above_ma20": false,
       "above_ma50": false
     },
     {
       "symbol": "IWM",
       "name": "Russell 2000 ETF",
-      "close": 275.8,
-      "change_pct": -0.33,
-      "above_ma20": true,
+      "close": 271.44,
+      "change_pct": -1.58,
+      "above_ma20": false,
       "above_ma50": false
     }
   ],
   "sectors": [
     {
-      "symbol": "XLV",
-      "name": "Health Care",
-      "close": 185.38,
-      "change_pct": 1.57,
+      "symbol": "XLC",
+      "name": "Communication Services",
+      "close": 109.91,
+      "change_pct": 1.74,
       "above_ma20": true,
       "above_ma50": true
     },
     {
-      "symbol": "XLRE",
-      "name": "Real Estate",
-      "close": 44.36,
-      "change_pct": 1.07,
+      "symbol": "XLV",
+      "name": "Health Care",
+      "close": 185.34,
+      "change_pct": -0.02,
       "above_ma20": true,
       "above_ma50": true
     },
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
-      "close": 92.62,
-      "change_pct": 1.0,
+      "close": 92.45,
+      "change_pct": -0.18,
       "above_ma20": true,
       "above_ma50": true
     },
     {
-      "symbol": "XLB",
-      "name": "Materials",
-      "close": 52.59,
-      "change_pct": 0.75,
+      "symbol": "XLF",
+      "name": "Financials",
+      "close": 56.25,
+      "change_pct": -0.35,
+      "above_ma20": false,
+      "above_ma50": true
+    },
+    {
+      "symbol": "XLRE",
+      "name": "Real Estate",
+      "close": 44.19,
+      "change_pct": -0.38,
+      "above_ma20": true,
+      "above_ma50": true
+    },
+    {
+      "symbol": "XLU",
+      "name": "Utilities",
+      "close": 44.16,
+      "change_pct": -0.56,
       "above_ma20": true,
       "above_ma50": true
     },
     {
       "symbol": "XLE",
       "name": "Energy",
-      "close": 62.91,
-      "change_pct": 0.13,
+      "close": 62.49,
+      "change_pct": -0.67,
       "above_ma20": true,
       "above_ma50": false
     },
     {
-      "symbol": "XLF",
-      "name": "Financials",
-      "close": 56.45,
-      "change_pct": -0.27,
-      "above_ma20": false,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLU",
-      "name": "Utilities",
-      "close": 44.41,
-      "change_pct": -0.54,
-      "above_ma20": true,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLC",
-      "name": "Communication Services",
-      "close": 108.03,
-      "change_pct": -0.55,
+      "symbol": "XLB",
+      "name": "Materials",
+      "close": 51.72,
+      "change_pct": -1.65,
       "above_ma20": true,
       "above_ma50": true
     },
     {
       "symbol": "XLY",
       "name": "Consumer Discretionary",
-      "close": 119.95,
-      "change_pct": -0.68,
-      "above_ma20": true,
+      "close": 117.33,
+      "change_pct": -2.18,
+      "above_ma20": false,
       "above_ma50": true
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
-      "close": 170.65,
-      "change_pct": -0.96,
+      "close": 166.91,
+      "change_pct": -2.19,
       "above_ma20": true,
-      "above_ma50": true
+      "above_ma50": false
     },
     {
       "symbol": "XLK",
       "name": "Technology",
-      "close": 160.81,
-      "change_pct": -3.76,
+      "close": 157.23,
+      "change_pct": -2.23,
       "above_ma20": false,
       "above_ma50": false
     }
   ],
-  "trend_count": 1,
-  "breadth": 5,
+  "trend_count": 0,
+  "breadth": 1,
   "source": "Yahoo Finance daily ETF chart data",
   "method": "Daily return, SMA20, SMA50; ETF proxies"
 }
