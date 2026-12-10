@@ -1,54 +1,126 @@
 {
-  "updated_at_utc": "2026-12-09T14:38:45.726375Z",
+  "updated_at_utc": "2026-12-10T05:37:05.349487Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T03:13:46Z",
+      "image": null,
+      "score": 35.7
+    },
+    {
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-09T14:23:00Z",
-      "image": "https://images.mktw.net/im-29058987",
-      "score": 35.97
+      "published_at": "2026-12-10T01:05:00Z",
+      "image": "https://images.mktw.net/im-57494051",
+      "score": 35.43
+    },
+    {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T23:53:13Z",
+      "image": null,
+      "score": 35.28
+    },
+    {
+      "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T23:17:22Z",
+      "image": null,
+      "score": 35.21
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T23:12:12Z",
+      "image": null,
+      "score": 35.2
+    },
+    {
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T22:59:12Z",
+      "image": null,
+      "score": 35.17
+    },
+    {
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-09T22:52:00Z",
+      "image": "https://images.mktw.net/im-14647584",
+      "score": 35.16
+    },
+    {
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T22:31:06Z",
+      "image": null,
+      "score": 35.11
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-09T22:27:00Z",
+      "image": "https://images.mktw.net/im-77705899",
+      "score": 35.1
+    },
+    {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T21:38:45Z",
+      "image": null,
+      "score": 35.0
+    },
+    {
+      "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T20:29:48Z",
+      "image": null,
+      "score": 34.86
     },
     {
       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
       "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T13:10:34Z",
+      "published_at": "2026-12-09T20:11:16Z",
       "image": null,
-      "score": 35.82
+      "score": 34.82
     },
     {
-      "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
-      "url": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-09T12:56:00Z",
-      "image": "https://images.mktw.net/im-98471302",
-      "score": 35.79
-    },
-    {
-      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-09T12:28:00Z",
-      "image": "https://images.mktw.net/im-61603256",
-      "score": 35.73
-    },
-    {
-      "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-      "url": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-09T12:27:00Z",
-      "image": "https://images.mktw.net/im-19654531",
-      "score": 35.73
-    },
-    {
-      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+      "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T12:21:29Z",
+      "published_at": "2026-12-09T20:11:45Z",
       "image": null,
-      "score": 35.71
+      "score": 34.82
+    },
+    {
+      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T19:51:39Z",
+      "image": null,
+      "score": 34.78
+    },
+    {
+      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T19:41:29Z",
+      "image": null,
+      "score": 34.76
     },
     {
       "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
@@ -56,15 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-09T12:11:58Z",
       "image": null,
-      "score": 35.69
-    },
-    {
-      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T12:00:02Z",
-      "image": null,
-      "score": 35.67
+      "score": 33.82
     },
     {
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -72,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-09T03:22:14Z",
       "image": null,
-      "score": 34.59
+      "score": 32.72
     },
     {
       "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
@@ -80,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-09T00:24:32Z",
       "image": null,
-      "score": 34.22
+      "score": 32.35
     },
     {
       "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
@@ -88,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-08T22:56:25Z",
       "image": null,
-      "score": 34.04
+      "score": 32.17
     },
     {
       "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
@@ -96,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-08T11:59:31Z",
       "image": null,
-      "score": 32.67
+      "score": 30.8
     },
     {
       "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
@@ -104,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-08T11:52:24Z",
       "image": null,
-      "score": 32.65
+      "score": 30.78
     },
     {
       "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
@@ -112,183 +176,119 @@
       "source": "CNBC",
       "published_at": "2026-12-08T02:17:56Z",
       "image": null,
-      "score": 31.46
-    },
-    {
-      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-      "source": "CNBC",
-      "published_at": "2026-12-07T19:34:51Z",
-      "image": null,
-      "score": 30.62
-    },
-    {
-      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-      "source": "CNBC",
-      "published_at": "2026-12-07T11:38:17Z",
-      "image": null,
       "score": 30.0
     },
     {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T14:35:28Z",
-      "image": null,
-      "score": 15.99
-    },
-    {
-      "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-      "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T14:31:10Z",
+      "published_at": "2026-12-10T05:27:47Z",
       "image": null,
       "score": 15.98
     },
     {
-      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T14:24:02Z",
+      "published_at": "2026-12-10T05:28:50Z",
       "image": null,
-      "score": 15.97
+      "score": 15.98
     },
     {
-      "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T14:14:55Z",
-      "image": null,
-      "score": 15.95
-    },
-    {
-      "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-      "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T13:53:08Z",
-      "image": null,
-      "score": 15.9
-    },
-    {
-      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T13:49:41Z",
-      "image": null,
-      "score": 15.9
-    },
-    {
-      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T13:34:13Z",
-      "image": null,
-      "score": 15.87
-    },
-    {
-      "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-      "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-      "source": "CNBC",
-      "published_at": "2026-12-09T13:25:39Z",
-      "image": null,
-      "score": 15.85
-    },
-    {
-      "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-09T13:27:00Z",
-      "image": "https://images.mktw.net/im-30800174",
-      "score": 15.85
+      "published_at": "2026-12-10T01:04:00Z",
+      "image": "https://images.mktw.net/im-93154663",
+      "score": 15.43
     },
     {
-      "title": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
-      "url": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-09T13:00:00Z",
-      "image": "https://images.mktw.net/im-759206",
-      "score": 15.79
+      "published_at": "2026-12-10T01:03:00Z",
+      "image": "https://images.mktw.net/im-801806",
+      "score": 15.43
     },
     {
-      "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
-      "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T00:25:35Z",
+      "image": null,
+      "score": 15.35
+    },
+    {
+      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T00:19:35Z",
+      "image": null,
+      "score": 15.34
+    },
+    {
+      "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T23:44:08Z",
+      "image": null,
+      "score": 15.26
+    },
+    {
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "source": "CNBC",
+      "published_at": "2026-12-09T23:24:29Z",
+      "image": null,
+      "score": 15.22
+    },
+    {
+      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-09T12:57:00Z",
-      "image": "https://images.mktw.net/im-99465391",
-      "score": 15.79
+      "published_at": "2026-12-09T22:38:00Z",
+      "image": "https://images.mktw.net/im-18955705",
+      "score": 15.13
     },
     {
-      "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-      "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+      "title": "How Lowe's plans to gain more market share in a slow housing market",
+      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T12:44:52Z",
+      "published_at": "2026-12-09T22:00:43Z",
       "image": null,
-      "score": 15.76
+      "score": 15.05
     },
     {
-      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T11:39:59Z",
+      "published_at": "2026-12-09T20:26:38Z",
       "image": null,
-      "score": 15.63
+      "score": 14.85
     },
     {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T06:24:15Z",
+      "published_at": "2026-12-09T18:46:44Z",
       "image": null,
-      "score": 14.97
+      "score": 14.65
     },
     {
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T03:58:35Z",
+      "published_at": "2026-12-09T18:34:12Z",
       "image": null,
-      "score": 14.67
+      "score": 14.62
     },
     {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T02:19:47Z",
+      "published_at": "2026-12-09T17:40:51Z",
       "image": null,
-      "score": 14.46
-    },
-    {
-      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "source": "CNBC",
-      "published_at": "2026-12-08T23:29:03Z",
-      "image": null,
-      "score": 14.1
-    },
-    {
-      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-      "source": "CNBC",
-      "published_at": "2026-12-08T21:49:12Z",
-      "image": null,
-      "score": 13.9
-    },
-    {
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "source": "CNBC",
-      "published_at": "2026-12-08T19:52:12Z",
-      "image": null,
-      "score": 13.65
-    },
-    {
-      "title": "Amazon testing four-legged delivery robots in Austin",
-      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-      "source": "CNBC",
-      "published_at": "2026-12-08T19:33:16Z",
-      "image": null,
-      "score": 13.61
+      "score": 14.51
     }
   ]
 }
