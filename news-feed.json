@@ -1,14 +1,22 @@
 {
-  "updated_at_utc": "2026-12-12T04:06:22.457908Z",
+  "updated_at_utc": "2026-12-12T19:30:11.124408Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-11T22:33:00Z",
-      "image": "https://images.mktw.net/im-54717112",
-      "score": 35.31
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T15:33:14Z",
+      "image": null,
+      "score": 35.51
+    },
+    {
+      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T13:01:01Z",
+      "image": null,
+      "score": 35.19
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -16,31 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T22:29:18Z",
       "image": null,
-      "score": 35.3
-    },
-    {
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-11T22:27:00Z",
-      "image": "https://images.mktw.net/im-09631159",
-      "score": 35.29
-    },
-    {
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-11T22:23:00Z",
-      "image": "https://images.mktw.net/im-24989464",
-      "score": 35.28
-    },
-    {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-11T22:08:00Z",
-      "image": "https://images.mktw.net/im-32629220",
-      "score": 35.25
+      "score": 33.37
     },
     {
       "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -48,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T19:52:02Z",
       "image": null,
-      "score": 34.97
+      "score": 33.05
     },
     {
       "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
@@ -56,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T14:46:51Z",
       "image": null,
-      "score": 34.33
+      "score": 32.41
     },
     {
       "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
@@ -64,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T12:42:27Z",
       "image": null,
-      "score": 34.08
+      "score": 32.15
     },
     {
       "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -72,15 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T02:39:55Z",
       "image": null,
-      "score": 32.82
-    },
-    {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T22:53:34Z",
-      "image": null,
-      "score": 32.35
+      "score": 30.9
     },
     {
       "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
@@ -88,23 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-10T20:59:16Z",
       "image": null,
-      "score": 32.11
-    },
-    {
-      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T18:28:17Z",
-      "image": null,
-      "score": 31.8
-    },
-    {
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T18:25:01Z",
-      "image": null,
-      "score": 31.79
+      "score": 30.19
     },
     {
       "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
@@ -112,15 +72,15 @@
       "source": "CNBC",
       "published_at": "2026-12-10T18:22:39Z",
       "image": null,
-      "score": 31.78
+      "score": 30.0
     },
     {
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
       "source": "CNBC",
-      "published_at": "2026-12-10T15:54:28Z",
+      "published_at": "2026-12-10T18:25:01Z",
       "image": null,
-      "score": 31.48
+      "score": 30.0
     },
     {
       "title": "The Fed hiked — now all eyes are on CPI",
@@ -128,23 +88,63 @@
       "source": "CNBC",
       "published_at": "2026-12-10T11:43:44Z",
       "image": null,
-      "score": 30.95
+      "score": 30.0
     },
     {
-      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T19:51:39Z",
+      "published_at": "2026-12-10T18:28:17Z",
       "image": null,
       "score": 30.0
     },
     {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "source": "CNBC",
-      "published_at": "2026-12-09T23:12:12Z",
+      "published_at": "2026-12-10T15:54:28Z",
       "image": null,
       "score": 30.0
+    },
+    {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T18:00:01Z",
+      "image": null,
+      "score": 15.81
+    },
+    {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T16:00:01Z",
+      "image": null,
+      "score": 15.56
+    },
+    {
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T13:00:01Z",
+      "image": null,
+      "score": 15.19
+    },
+    {
+      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T13:00:01Z",
+      "image": null,
+      "score": 15.19
+    },
+    {
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T06:00:01Z",
+      "image": null,
+      "score": 14.31
     },
     {
       "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
@@ -152,23 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T23:39:15Z",
       "image": null,
-      "score": 15.44
-    },
-    {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-11T21:41:00Z",
-      "image": "https://images.mktw.net/im-74334873",
-      "score": 15.2
-    },
-    {
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T20:37:45Z",
-      "image": null,
-      "score": 15.07
+      "score": 13.52
     },
     {
       "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
@@ -176,15 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T20:23:20Z",
       "image": null,
-      "score": 15.04
-    },
-    {
-      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:58:33Z",
-      "image": null,
-      "score": 14.98
+      "score": 13.11
     },
     {
       "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
@@ -192,23 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T19:25:30Z",
       "image": null,
-      "score": 14.91
-    },
-    {
-      "title": "Meta soars in a tough week for the market. What's going right there",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:23:22Z",
-      "image": null,
-      "score": 14.91
-    },
-    {
-      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:21:19Z",
-      "image": null,
-      "score": 14.91
+      "score": 12.99
     },
     {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -216,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T15:29:07Z",
       "image": null,
-      "score": 14.42
+      "score": 12.5
     },
     {
       "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
@@ -224,15 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T11:51:30Z",
       "image": null,
-      "score": 13.97
-    },
-    {
-      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T09:00:01Z",
-      "image": null,
-      "score": 13.61
+      "score": 12.04
     },
     {
       "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
@@ -240,15 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T06:00:01Z",
       "image": null,
-      "score": 13.24
-    },
-    {
-      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T00:56:16Z",
-      "image": null,
-      "score": 12.6
+      "score": 11.31
     },
     {
       "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
@@ -256,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-10T21:36:33Z",
       "image": null,
-      "score": 12.19
+      "score": 10.26
     },
     {
       "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
@@ -264,23 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-10T19:45:39Z",
       "image": null,
-      "score": 11.96
-    },
-    {
-      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T13:28:56Z",
-      "image": null,
-      "score": 11.17
-    },
-    {
-      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T13:26:08Z",
-      "image": null,
-      "score": 11.17
+      "score": 10.03
     },
     {
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
@@ -288,7 +216,31 @@
       "source": "CNBC",
       "published_at": "2026-12-10T12:42:37Z",
       "image": null,
-      "score": 11.08
+      "score": 10.0
+    },
+    {
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T13:28:56Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "TSMC’s November sales jump as AI chip demand stays strong",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T05:56:26Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T13:26:08Z",
+      "image": null,
+      "score": 10.0
     }
   ]
 }
