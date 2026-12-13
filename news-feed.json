@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-12-12T19:30:11.124408Z",
+  "updated_at_utc": "2026-12-13T08:06:56.612598Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-12T19:50:00Z",
+      "image": "https://images.mktw.net/im-16896310",
+      "score": 34.46
+    },
     {
       "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
       "source": "CNBC",
       "published_at": "2026-12-12T15:33:14Z",
       "image": null,
-      "score": 35.51
-    },
-    {
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "source": "CNBC",
-      "published_at": "2026-12-12T13:01:01Z",
-      "image": null,
-      "score": 35.19
+      "score": 33.93
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -24,15 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T22:29:18Z",
       "image": null,
-      "score": 33.37
-    },
-    {
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:52:02Z",
-      "image": null,
-      "score": 33.05
+      "score": 31.8
     },
     {
       "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
@@ -40,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T14:46:51Z",
       "image": null,
-      "score": 32.41
+      "score": 30.83
     },
     {
       "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
@@ -48,15 +40,15 @@
       "source": "CNBC",
       "published_at": "2026-12-11T12:42:27Z",
       "image": null,
-      "score": 32.15
+      "score": 30.57
     },
     {
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
       "source": "CNBC",
-      "published_at": "2026-12-11T02:39:55Z",
+      "published_at": "2026-12-10T17:31:32Z",
       "image": null,
-      "score": 30.9
+      "score": 30.0
     },
     {
       "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
@@ -64,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-10T20:59:16Z",
       "image": null,
-      "score": 30.19
+      "score": 30.0
     },
     {
       "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
@@ -91,6 +83,14 @@
       "score": 30.0
     },
     {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "source": "CNBC",
+      "published_at": "2026-12-11T02:39:55Z",
+      "image": null,
+      "score": 30.0
+    },
+    {
       "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "source": "CNBC",
@@ -107,12 +107,20 @@
       "score": 30.0
     },
     {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "source": "CNBC",
+      "published_at": "2026-12-12T20:28:14Z",
+      "image": null,
+      "score": 14.54
+    },
+    {
       "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
       "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
       "source": "CNBC",
       "published_at": "2026-12-12T18:00:01Z",
       "image": null,
-      "score": 15.81
+      "score": 14.24
     },
     {
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -120,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T16:00:01Z",
       "image": null,
-      "score": 15.56
+      "score": 13.99
     },
     {
       "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
@@ -128,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T13:00:01Z",
       "image": null,
-      "score": 15.19
+      "score": 13.61
     },
     {
       "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
@@ -136,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T13:00:01Z",
       "image": null,
-      "score": 15.19
+      "score": 13.61
     },
     {
       "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
@@ -144,15 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T06:00:01Z",
       "image": null,
-      "score": 14.31
-    },
-    {
-      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T23:39:15Z",
-      "image": null,
-      "score": 13.52
+      "score": 12.74
     },
     {
       "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
@@ -160,15 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T20:23:20Z",
       "image": null,
-      "score": 13.11
-    },
-    {
-      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:25:30Z",
-      "image": null,
-      "score": 12.99
+      "score": 11.53
     },
     {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -176,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T15:29:07Z",
       "image": null,
-      "score": 12.5
+      "score": 10.92
     },
     {
       "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
@@ -184,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T11:51:30Z",
       "image": null,
-      "score": 12.04
+      "score": 10.47
     },
     {
       "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
@@ -192,23 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-11T06:00:01Z",
       "image": null,
-      "score": 11.31
-    },
-    {
-      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T21:36:33Z",
-      "image": null,
-      "score": 10.26
-    },
-    {
-      "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-      "source": "CNBC",
-      "published_at": "2026-12-10T19:45:39Z",
-      "image": null,
-      "score": 10.03
+      "score": 10.0
     },
     {
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
@@ -219,18 +195,26 @@
       "score": 10.0
     },
     {
-      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
       "source": "CNBC",
-      "published_at": "2026-12-10T13:28:56Z",
+      "published_at": "2026-12-10T21:36:33Z",
       "image": null,
       "score": 10.0
     },
     {
-      "title": "TSMC’s November sales jump as AI chip demand stays strong",
-      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
       "source": "CNBC",
-      "published_at": "2026-12-10T05:56:26Z",
+      "published_at": "2026-12-10T19:45:39Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "source": "CNBC",
+      "published_at": "2026-12-10T13:28:56Z",
       "image": null,
       "score": 10.0
     },
