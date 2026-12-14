@@ -1,54 +1,46 @@
 {
-  "updated_at_utc": "2026-12-13T23:43:08.617730Z",
+  "updated_at_utc": "2026-12-14T13:45:10.227846Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-14T13:11:00Z",
+      "image": "https://images.mktw.net/im-03090121",
+      "score": 35.93
+    },
+    {
+      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-14T12:07:00Z",
+      "image": "https://images.mktw.net/im-42812753",
+      "score": 35.8
+    },
+    {
+      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+      "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-14T11:57:00Z",
+      "image": "https://images.mktw.net/im-25586558",
+      "score": 35.77
+    },
+    {
+      "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are easier to bet on",
+      "url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-14T11:15:00Z",
+      "image": "https://images.mktw.net/im-78843152",
+      "score": 35.69
+    },
+    {
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
       "source": "CNBC",
-      "published_at": "2026-12-13T22:47:31Z",
+      "published_at": "2026-12-14T06:49:05Z",
       "image": null,
-      "score": 35.88
-    },
-    {
-      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-      "source": "CNBC",
-      "published_at": "2026-12-13T17:35:20Z",
-      "image": null,
-      "score": 35.23
-    },
-    {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-13T15:56:00Z",
-      "image": "https://images.mktw.net/im-86144657",
-      "score": 35.03
-    },
-    {
-      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-13T15:00:00Z",
-      "image": "https://images.mktw.net/im-68787435",
-      "score": 34.91
-    },
-    {
-      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-13T14:00:00Z",
-      "image": "https://images.mktw.net/im-41533031",
-      "score": 34.79
-    },
-    {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-12T19:50:00Z",
-      "image": "https://images.mktw.net/im-16896310",
-      "score": 32.51
+      "score": 35.13
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -67,20 +59,60 @@
       "score": 30.0
     },
     {
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
       "source": "CNBC",
-      "published_at": "2026-12-11T12:42:27Z",
+      "published_at": "2026-12-14T13:14:07Z",
       "image": null,
-      "score": 30.0
+      "score": 15.94
     },
     {
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+      "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
       "source": "CNBC",
-      "published_at": "2026-12-11T02:39:55Z",
+      "published_at": "2026-12-14T11:57:02Z",
       "image": null,
-      "score": 30.0
+      "score": 15.77
+    },
+    {
+      "title": "Oracle and Anthropic divide the tech trade",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "source": "CNBC",
+      "published_at": "2026-12-14T11:49:05Z",
+      "image": null,
+      "score": 15.76
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "source": "CNBC",
+      "published_at": "2026-12-14T08:57:27Z",
+      "image": null,
+      "score": 15.4
+    },
+    {
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC",
+      "published_at": "2026-12-14T07:36:31Z",
+      "image": null,
+      "score": 15.23
+    },
+    {
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "source": "CNBC",
+      "published_at": "2026-12-14T06:27:40Z",
+      "image": null,
+      "score": 15.09
+    },
+    {
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "source": "CNBC",
+      "published_at": "2026-12-14T03:13:05Z",
+      "image": null,
+      "score": 14.68
     },
     {
       "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -88,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-13T21:13:06Z",
       "image": null,
-      "score": 15.69
+      "score": 13.93
     },
     {
       "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
@@ -96,7 +128,15 @@
       "source": "CNBC",
       "published_at": "2026-12-13T15:46:31Z",
       "image": null,
-      "score": 15.01
+      "score": 13.25
+    },
+    {
+      "title": "4 big things we're watching in the stock market this week",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "source": "CNBC",
+      "published_at": "2026-12-13T15:40:54Z",
+      "image": null,
+      "score": 13.24
     },
     {
       "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
@@ -104,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-13T14:50:37Z",
       "image": null,
-      "score": 14.89
+      "score": 13.14
     },
     {
       "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
@@ -112,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-13T13:37:55Z",
       "image": null,
-      "score": 14.74
+      "score": 12.98
     },
     {
       "title": "AI is changing how shoppers find gifts this holiday season",
@@ -120,15 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-13T13:00:01Z",
       "image": null,
-      "score": 14.66
-    },
-    {
-      "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
-      "url": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
-      "source": "CNBC",
-      "published_at": "2026-12-13T13:00:01Z",
-      "image": null,
-      "score": 14.66
+      "score": 12.91
     },
     {
       "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
@@ -136,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T20:28:14Z",
       "image": null,
-      "score": 12.59
+      "score": 10.84
     },
     {
       "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -144,15 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-12T18:00:01Z",
       "image": null,
-      "score": 12.29
-    },
-    {
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "source": "CNBC",
-      "published_at": "2026-12-12T16:00:01Z",
-      "image": null,
-      "score": 12.04
+      "score": 10.53
     },
     {
       "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
@@ -160,29 +184,13 @@
       "source": "CNBC",
       "published_at": "2026-12-12T13:00:01Z",
       "image": null,
-      "score": 11.66
+      "score": 10.0
     },
     {
       "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
       "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
       "source": "CNBC",
       "published_at": "2026-12-12T06:00:01Z",
-      "image": null,
-      "score": 10.79
-    },
-    {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T07:02:01Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
-      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T11:51:30Z",
       "image": null,
       "score": 10.0
     },
@@ -191,14 +199,6 @@
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "source": "CNBC",
       "published_at": "2026-12-11T15:29:07Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "source": "CNBC",
-      "published_at": "2026-12-11T06:00:01Z",
       "image": null,
       "score": 10.0
     }
