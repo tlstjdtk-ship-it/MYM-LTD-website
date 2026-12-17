@@ -1,14 +1,30 @@
 {
-  "updated_at_utc": "2026-12-16T23:13:24.541129Z",
+  "updated_at_utc": "2026-12-17T03:27:42.733629Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "source": "CNBC",
+      "published_at": "2026-12-17T00:01:01Z",
+      "image": null,
+      "score": 35.57
+    },
+    {
+      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "source": "CNBC",
+      "published_at": "2026-12-16T23:14:02Z",
+      "image": null,
+      "score": 35.47
+    },
     {
       "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
       "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
       "source": "CNBC",
       "published_at": "2026-12-16T23:11:24Z",
       "image": null,
-      "score": 36.0
+      "score": 35.47
     },
     {
       "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
@@ -16,7 +32,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-16T22:46:00Z",
       "image": "https://images.mktw.net/im-63949548",
-      "score": 35.94
+      "score": 35.41
     },
     {
       "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
@@ -24,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T22:00:23Z",
       "image": null,
-      "score": 35.85
+      "score": 35.32
     },
     {
       "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
@@ -32,7 +48,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-16T21:54:00Z",
       "image": "https://images.mktw.net/im-40268001",
-      "score": 35.83
+      "score": 35.3
     },
     {
       "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
@@ -40,7 +56,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-16T21:41:00Z",
       "image": "https://images.mktw.net/im-97681715",
-      "score": 35.81
+      "score": 35.28
     },
     {
       "title": "Wall Street under pressure as 2026 gains slip away",
@@ -48,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T19:06:37Z",
       "image": null,
-      "score": 35.49
+      "score": 34.96
     },
     {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -56,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T12:55:28Z",
       "image": null,
-      "score": 34.71
+      "score": 34.18
     },
     {
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
@@ -64,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T02:54:29Z",
       "image": null,
-      "score": 33.46
+      "score": 32.93
     },
     {
       "title": "Oracle pops 10% as analysts applaud earnings momentum",
@@ -72,15 +88,15 @@
       "source": "CNBC",
       "published_at": "2026-12-15T21:01:02Z",
       "image": null,
-      "score": 32.72
+      "score": 32.19
     },
     {
-      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
       "source": "CNBC",
-      "published_at": "2026-12-14T23:41:07Z",
+      "published_at": "2026-12-17T01:22:57Z",
       "image": null,
-      "score": 30.06
+      "score": 15.74
     },
     {
       "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
@@ -88,7 +104,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-16T22:48:00Z",
       "image": "https://images.mktw.net/im-59621753",
-      "score": 15.95
+      "score": 15.42
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -96,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T22:44:02Z",
       "image": null,
-      "score": 15.94
+      "score": 15.41
     },
     {
       "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
@@ -104,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T22:45:46Z",
       "image": null,
-      "score": 15.94
+      "score": 15.41
     },
     {
       "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
@@ -112,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T21:58:12Z",
       "image": null,
-      "score": 15.84
+      "score": 15.31
     },
     {
       "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
@@ -120,7 +136,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-16T21:13:00Z",
       "image": "https://images.mktw.net/im-78035020",
-      "score": 15.75
+      "score": 15.22
     },
     {
       "title": "Options Action: A massive trade just happened in Anthropic",
@@ -128,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T20:56:25Z",
       "image": null,
-      "score": 15.71
+      "score": 15.18
     },
     {
       "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -136,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T20:48:55Z",
       "image": null,
-      "score": 15.7
+      "score": 15.17
     },
     {
       "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
@@ -144,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T20:33:01Z",
       "image": null,
-      "score": 15.67
+      "score": 15.14
     },
     {
       "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
@@ -152,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T19:46:38Z",
       "image": null,
-      "score": 15.57
+      "score": 15.04
     },
     {
       "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
@@ -160,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T19:42:05Z",
       "image": null,
-      "score": 15.56
+      "score": 15.03
     },
     {
       "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -168,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T16:39:42Z",
       "image": null,
-      "score": 15.18
+      "score": 14.65
     },
     {
       "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
@@ -176,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T15:27:07Z",
       "image": null,
-      "score": 15.03
+      "score": 14.5
     },
     {
       "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -184,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T14:58:27Z",
       "image": null,
-      "score": 14.97
+      "score": 14.44
     },
     {
       "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
@@ -192,15 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T12:50:01Z",
       "image": null,
-      "score": 14.7
-    },
-    {
-      "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-      "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-      "source": "CNBC",
-      "published_at": "2026-12-16T10:30:01Z",
-      "image": null,
-      "score": 14.41
+      "score": 14.17
     },
     {
       "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
@@ -208,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T10:21:11Z",
       "image": null,
-      "score": 14.39
+      "score": 13.86
     },
     {
       "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
@@ -216,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T23:41:39Z",
       "image": null,
-      "score": 13.06
+      "score": 12.53
     },
     {
       "title": "Tesla gets EU approval for assisted driving system",
@@ -224,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T21:10:18Z",
       "image": null,
-      "score": 12.74
+      "score": 12.21
     },
     {
       "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
@@ -232,7 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T20:25:57Z",
       "image": null,
-      "score": 12.65
+      "score": 12.12
     },
     {
       "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
@@ -240,7 +248,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T20:10:10Z",
       "image": null,
-      "score": 12.62
+      "score": 12.09
     },
     {
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -248,7 +256,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T18:28:58Z",
       "image": null,
-      "score": 12.41
+      "score": 11.88
     },
     {
       "title": "Trade tensions and the tech trade keep investors on the sidelines",
@@ -256,7 +264,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T14:38:01Z",
       "image": null,
-      "score": 11.93
+      "score": 11.4
     },
     {
       "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
@@ -264,31 +272,7 @@
       "source": "CNBC",
       "published_at": "2026-12-15T13:30:01Z",
       "image": null,
-      "score": 11.78
-    },
-    {
-      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-      "source": "CNBC",
-      "published_at": "2026-12-15T00:30:14Z",
-      "image": null,
-      "score": 10.16
-    },
-    {
-      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "source": "CNBC",
-      "published_at": "2026-12-14T22:27:41Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-      "source": "CNBC",
-      "published_at": "2026-12-14T20:12:47Z",
-      "image": null,
-      "score": 10.0
+      "score": 11.25
     }
   ]
 }
