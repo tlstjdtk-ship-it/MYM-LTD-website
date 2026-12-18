@@ -1,14 +1,30 @@
 {
-  "updated_at_utc": "2026-12-18T00:24:05.210603Z",
+  "updated_at_utc": "2026-12-18T05:48:57.194771Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
       "source": "CNBC",
-      "published_at": "2026-12-18T00:00:10Z",
+      "published_at": "2026-12-18T03:58:03Z",
       "image": null,
-      "score": 35.95
+      "score": 35.77
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-18T02:46:00Z",
+      "image": "https://images.mktw.net/im-09152203",
+      "score": 35.62
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-18T01:07:00Z",
+      "image": "https://images.mktw.net/im-51502756",
+      "score": 35.41
     },
     {
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -16,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T23:21:06Z",
       "image": null,
-      "score": 35.87
+      "score": 35.19
     },
     {
       "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
@@ -24,15 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T23:15:50Z",
       "image": null,
-      "score": 35.86
-    },
-    {
-      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-17T22:27:00Z",
-      "image": "https://images.mktw.net/im-09152203",
-      "score": 35.76
+      "score": 35.18
     },
     {
       "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
@@ -40,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T22:15:31Z",
       "image": null,
-      "score": 35.73
+      "score": 35.06
     },
     {
       "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
@@ -48,7 +56,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-17T21:44:00Z",
       "image": "https://images.mktw.net/im-84526264",
-      "score": 35.67
+      "score": 34.99
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -56,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T19:40:59Z",
       "image": null,
-      "score": 35.41
+      "score": 34.73
     },
     {
       "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
@@ -64,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T19:27:45Z",
       "image": null,
-      "score": 35.38
+      "score": 34.71
     },
     {
       "title": "Nvidia options did something interesting during Lutnick's testimony",
@@ -72,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T19:19:18Z",
       "image": null,
-      "score": 35.37
+      "score": 34.69
     },
     {
       "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
@@ -80,7 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T13:06:02Z",
       "image": null,
-      "score": 34.59
+      "score": 33.91
     },
     {
       "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
@@ -88,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T12:43:19Z",
       "image": null,
-      "score": 34.54
+      "score": 33.86
     },
     {
       "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -96,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T12:40:35Z",
       "image": null,
-      "score": 34.53
+      "score": 33.86
     },
     {
       "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
@@ -104,7 +112,23 @@
       "source": "CNBC",
       "published_at": "2026-12-16T23:11:24Z",
       "image": null,
-      "score": 32.85
+      "score": 32.17
+    },
+    {
+      "title": "How managers can coach their teams as AI changes the job",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "source": "CNBC",
+      "published_at": "2026-12-18T05:01:01Z",
+      "image": null,
+      "score": 15.9
+    },
+    {
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC",
+      "published_at": "2026-12-18T01:48:52Z",
+      "image": null,
+      "score": 15.5
     },
     {
       "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
@@ -112,7 +136,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-17T23:11:00Z",
       "image": "https://images.mktw.net/im-20434440",
-      "score": 15.85
+      "score": 15.17
     },
     {
       "title": "NYC Council passes delivery bill that targets Amazon’s package network",
@@ -120,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T21:33:21Z",
       "image": null,
-      "score": 15.64
+      "score": 14.97
     },
     {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
@@ -128,15 +152,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-17T21:28:00Z",
       "image": "https://images.mktw.net/im-80454389",
-      "score": 15.63
-    },
-    {
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T21:13:23Z",
-      "image": null,
-      "score": 15.6
+      "score": 14.96
     },
     {
       "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -144,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T19:47:04Z",
       "image": null,
-      "score": 15.42
+      "score": 14.75
     },
     {
       "title": "How to protect your money and data from AI threats — and prepare for outages",
@@ -152,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T16:26:22Z",
       "image": null,
-      "score": 15.0
+      "score": 14.33
     },
     {
       "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -160,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T14:30:01Z",
       "image": null,
-      "score": 14.76
+      "score": 14.09
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -168,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T08:56:23Z",
       "image": null,
-      "score": 14.07
+      "score": 13.39
     },
     {
       "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -176,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T01:22:57Z",
       "image": null,
-      "score": 13.12
+      "score": 12.45
     },
     {
       "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
@@ -184,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T22:45:46Z",
       "image": null,
-      "score": 12.8
+      "score": 12.12
     },
     {
       "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
@@ -192,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T21:58:12Z",
       "image": null,
-      "score": 12.7
+      "score": 12.02
     },
     {
       "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -200,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T20:48:55Z",
       "image": null,
-      "score": 12.55
+      "score": 11.87
     },
     {
       "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
@@ -208,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T19:46:38Z",
       "image": null,
-      "score": 12.42
+      "score": 11.75
     },
     {
       "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
@@ -216,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T19:42:05Z",
       "image": null,
-      "score": 12.41
+      "score": 11.74
     },
     {
       "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -224,7 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T16:39:42Z",
       "image": null,
-      "score": 12.03
+      "score": 11.36
     },
     {
       "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -232,15 +248,7 @@
       "source": "CNBC",
       "published_at": "2026-12-16T14:58:27Z",
       "image": null,
-      "score": 11.82
-    },
-    {
-      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-      "source": "CNBC",
-      "published_at": "2026-12-16T12:50:01Z",
-      "image": null,
-      "score": 11.55
+      "score": 11.14
     },
     {
       "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
