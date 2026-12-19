@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T01:08:07.774824Z",
+  "updated_at_utc": "2026-12-19T06:51:52.406016Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-18T21:47:00Z",
       "image": "https://images.mktw.net/im-54768770",
-      "score": 35.58
+      "score": 34.86
     },
     {
       "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
@@ -16,7 +16,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-18T20:47:00Z",
       "image": "https://images.mktw.net/im-57267185",
-      "score": 35.46
+      "score": 34.74
     },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -24,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:54:20Z",
       "image": null,
-      "score": 35.35
+      "score": 34.63
     },
     {
       "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
@@ -32,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:31:31Z",
       "image": null,
-      "score": 35.3
+      "score": 34.58
     },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -40,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T17:11:02Z",
       "image": null,
-      "score": 35.01
+      "score": 34.29
     },
     {
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -48,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T15:00:53Z",
       "image": null,
-      "score": 34.73
+      "score": 34.02
     },
     {
       "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
@@ -56,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T13:49:13Z",
       "image": null,
-      "score": 34.59
+      "score": 33.87
     },
     {
       "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -64,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T13:24:32Z",
       "image": null,
-      "score": 34.53
+      "score": 33.82
     },
     {
       "title": "Micron earnings test tech-fueled stock market rally",
@@ -72,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T11:14:04Z",
       "image": null,
-      "score": 34.26
+      "score": 33.55
     },
     {
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -80,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T10:25:10Z",
       "image": null,
-      "score": 34.16
+      "score": 33.44
     },
     {
       "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
@@ -88,7 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T22:15:31Z",
       "image": null,
-      "score": 32.64
+      "score": 31.92
     },
     {
       "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
@@ -96,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T13:06:02Z",
       "image": null,
-      "score": 31.5
+      "score": 30.78
     },
     {
       "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
@@ -104,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T12:43:19Z",
       "image": null,
-      "score": 31.45
+      "score": 30.73
     },
     {
       "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -112,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T12:40:35Z",
       "image": null,
-      "score": 31.44
+      "score": 30.73
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -120,7 +120,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-18T23:32:00Z",
       "image": "https://images.mktw.net/im-45418197",
-      "score": 15.8
+      "score": 15.08
     },
     {
       "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
@@ -128,7 +128,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-18T23:12:00Z",
       "image": "https://images.mktw.net/im-49241169",
-      "score": 15.76
+      "score": 15.04
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -136,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:43:03Z",
       "image": null,
-      "score": 15.7
+      "score": 14.98
     },
     {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -144,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:13:40Z",
       "image": null,
-      "score": 15.64
+      "score": 14.92
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -152,7 +152,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-18T22:01:00Z",
       "image": "https://images.mktw.net/im-771629",
-      "score": 15.61
+      "score": 14.89
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -160,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:26:06Z",
       "image": null,
-      "score": 15.54
+      "score": 14.82
     },
     {
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -168,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:27:34Z",
       "image": null,
-      "score": 15.54
+      "score": 14.82
     },
     {
       "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -176,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T20:06:55Z",
       "image": null,
-      "score": 15.37
+      "score": 14.66
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -184,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:58:58Z",
       "image": null,
-      "score": 15.36
+      "score": 14.64
     },
     {
       "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -192,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:25:48Z",
       "image": null,
-      "score": 15.29
+      "score": 14.57
     },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -200,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:20:57Z",
       "image": null,
-      "score": 15.28
+      "score": 14.56
     },
     {
       "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
@@ -208,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T16:59:15Z",
       "image": null,
-      "score": 14.98
+      "score": 14.27
     },
     {
       "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
@@ -216,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T15:57:44Z",
       "image": null,
-      "score": 14.85
+      "score": 14.14
     },
     {
       "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
@@ -224,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T14:32:46Z",
       "image": null,
-      "score": 14.68
+      "score": 13.96
     },
     {
       "title": "How managers can coach their teams as AI changes the job",
@@ -232,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T12:36:59Z",
       "image": null,
-      "score": 14.44
+      "score": 13.72
     },
     {
       "title": "NYC Council passes delivery bill that targets Amazon’s package network",
@@ -240,7 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T21:33:21Z",
       "image": null,
-      "score": 12.55
+      "score": 11.84
     },
     {
       "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -248,7 +248,7 @@
       "source": "CNBC",
       "published_at": "2026-12-17T14:30:01Z",
       "image": null,
-      "score": 11.67
+      "score": 10.95
     }
   ]
 }
