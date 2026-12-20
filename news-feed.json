@@ -1,22 +1,30 @@
 {
-  "updated_at_utc": "2026-12-20T08:40:23.799752Z",
+  "updated_at_utc": "2026-12-20T15:11:07.299857Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "source": "CNBC",
+      "published_at": "2026-12-20T13:00:01Z",
+      "image": null,
+      "score": 35.73
+    },
+    {
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "source": "CNBC",
+      "published_at": "2026-12-20T12:45:45Z",
+      "image": null,
+      "score": 35.7
+    },
     {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
       "source": "CNBC",
       "published_at": "2026-12-19T18:19:58Z",
       "image": null,
-      "score": 34.21
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T19:54:20Z",
-      "image": null,
-      "score": 31.4
+      "score": 33.39
     },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -24,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T17:11:02Z",
       "image": null,
-      "score": 31.06
+      "score": 30.25
     },
     {
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -32,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T15:00:53Z",
       "image": null,
-      "score": 30.79
+      "score": 30.0
     },
     {
       "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
@@ -40,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T13:49:13Z",
       "image": null,
-      "score": 30.64
+      "score": 30.0
     },
     {
       "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -48,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T13:24:32Z",
       "image": null,
-      "score": 30.59
+      "score": 30.0
     },
     {
       "title": "Micron earnings test tech-fueled stock market rally",
@@ -56,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T11:14:04Z",
       "image": null,
-      "score": 30.32
+      "score": 30.0
     },
     {
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -64,47 +72,23 @@
       "source": "CNBC",
       "published_at": "2026-12-18T10:25:10Z",
       "image": null,
-      "score": 30.22
-    },
-    {
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T22:15:31Z",
-      "image": null,
-      "score": 30.0
-    },
-    {
-      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T12:43:19Z",
-      "image": null,
-      "score": 30.0
-    },
-    {
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T12:40:35Z",
-      "image": null,
-      "score": 30.0
-    },
-    {
-      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T13:06:02Z",
-      "image": null,
       "score": 30.0
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-19T21:30:00Z",
+      "published_at": "2026-12-20T13:30:00Z",
       "image": "https://images.mktw.net/im-45418197",
-      "score": 14.6
+      "score": 15.79
+    },
+    {
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "source": "CNBC",
+      "published_at": "2026-12-20T13:00:01Z",
+      "image": null,
+      "score": 15.73
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -112,15 +96,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-19T19:31:00Z",
       "image": "https://images.mktw.net/im-771629",
-      "score": 14.36
-    },
-    {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-19T15:13:00Z",
-      "image": "https://images.mktw.net/im-27939126",
-      "score": 13.82
+      "score": 13.54
     },
     {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -128,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-19T14:59:19Z",
       "image": null,
-      "score": 13.79
+      "score": 12.98
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -136,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:43:03Z",
       "image": null,
-      "score": 11.76
+      "score": 10.94
     },
     {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -144,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:13:40Z",
       "image": null,
-      "score": 11.69
+      "score": 10.88
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -152,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:26:06Z",
       "image": null,
-      "score": 11.6
+      "score": 10.78
     },
     {
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -160,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:27:34Z",
       "image": null,
-      "score": 11.6
+      "score": 10.78
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -168,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:58:58Z",
       "image": null,
-      "score": 11.41
+      "score": 10.6
     },
     {
       "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -176,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:25:48Z",
       "image": null,
-      "score": 11.34
+      "score": 10.53
     },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -184,21 +160,13 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:20:57Z",
       "image": null,
-      "score": 11.33
+      "score": 10.52
     },
     {
       "title": "How managers can coach their teams as AI changes the job",
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "source": "CNBC",
       "published_at": "2026-12-18T12:36:59Z",
-      "image": null,
-      "score": 10.49
-    },
-    {
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T14:30:01Z",
       "image": null,
       "score": 10.0
     },
