@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-20T19:31:43.757543Z",
+  "updated_at_utc": "2026-12-20T22:42:18.944614Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "source": "CNBC",
-      "published_at": "2026-12-20T19:06:43Z",
+      "published_at": "2026-12-20T20:06:14Z",
       "image": null,
-      "score": 35.95
+      "score": 35.67
     },
     {
       "title": "Running shoes are booming. Wall Street isn't sold",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T13:00:01Z",
       "image": null,
-      "score": 35.18
+      "score": 34.79
     },
     {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -24,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T12:45:45Z",
       "image": null,
-      "score": 35.15
+      "score": 34.76
     },
     {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -32,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-19T18:19:58Z",
       "image": null,
-      "score": 32.85
+      "score": 32.45
     },
     {
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -80,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T19:30:58Z",
       "image": null,
-      "score": 16.0
+      "score": 15.6
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -88,7 +88,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-20T17:05:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.69
+      "score": 15.3
     },
     {
       "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
@@ -96,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T13:00:01Z",
       "image": null,
-      "score": 15.18
+      "score": 14.79
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -104,7 +104,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-19T19:31:00Z",
       "image": "https://images.mktw.net/im-771629",
-      "score": 13.0
+      "score": 12.6
     },
     {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -112,23 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-19T14:59:19Z",
       "image": null,
-      "score": 12.43
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T22:43:03Z",
-      "image": null,
-      "score": 10.4
-    },
-    {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T22:13:40Z",
-      "image": null,
-      "score": 10.34
+      "score": 12.04
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -136,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:26:06Z",
       "image": null,
-      "score": 10.24
+      "score": 10.0
     },
     {
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -144,7 +128,23 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:27:34Z",
       "image": null,
-      "score": 10.24
+      "score": 10.0
+    },
+    {
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC",
+      "published_at": "2026-12-18T22:13:40Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "source": "CNBC",
+      "published_at": "2026-12-18T22:43:03Z",
+      "image": null,
+      "score": 10.0
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -152,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:58:58Z",
       "image": null,
-      "score": 10.06
+      "score": 10.0
     },
     {
       "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -175,14 +175,6 @@
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "source": "CNBC",
       "published_at": "2026-12-18T12:36:59Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC",
-      "published_at": "2026-12-17T21:33:21Z",
       "image": null,
       "score": 10.0
     }
