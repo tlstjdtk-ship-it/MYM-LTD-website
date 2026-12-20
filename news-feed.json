@@ -1,14 +1,22 @@
 {
-  "updated_at_utc": "2026-12-20T15:11:07.299857Z",
+  "updated_at_utc": "2026-12-20T19:31:43.757543Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC",
+      "published_at": "2026-12-20T19:06:43Z",
+      "image": null,
+      "score": 35.95
+    },
     {
       "title": "Running shoes are booming. Wall Street isn't sold",
       "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
       "source": "CNBC",
       "published_at": "2026-12-20T13:00:01Z",
       "image": null,
-      "score": 35.73
+      "score": 35.18
     },
     {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -16,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T12:45:45Z",
       "image": null,
-      "score": 35.7
+      "score": 35.15
     },
     {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -24,15 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-19T18:19:58Z",
       "image": null,
-      "score": 33.39
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T17:11:02Z",
-      "image": null,
-      "score": 30.25
+      "score": 32.85
     },
     {
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -75,12 +75,20 @@
       "score": 30.0
     },
     {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC",
+      "published_at": "2026-12-20T19:30:58Z",
+      "image": null,
+      "score": 16.0
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-20T13:30:00Z",
-      "image": "https://images.mktw.net/im-45418197",
-      "score": 15.79
+      "published_at": "2026-12-20T17:05:00Z",
+      "image": "https://images.mktw.net/im-88436405",
+      "score": 15.69
     },
     {
       "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
@@ -88,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T13:00:01Z",
       "image": null,
-      "score": 15.73
+      "score": 15.18
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -96,7 +104,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-19T19:31:00Z",
       "image": "https://images.mktw.net/im-771629",
-      "score": 13.54
+      "score": 13.0
     },
     {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -104,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-19T14:59:19Z",
       "image": null,
-      "score": 12.98
+      "score": 12.43
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -112,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:43:03Z",
       "image": null,
-      "score": 10.94
+      "score": 10.4
     },
     {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -120,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T22:13:40Z",
       "image": null,
-      "score": 10.88
+      "score": 10.34
     },
     {
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -128,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:26:06Z",
       "image": null,
-      "score": 10.78
+      "score": 10.24
     },
     {
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -136,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T21:27:34Z",
       "image": null,
-      "score": 10.78
+      "score": 10.24
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -144,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:58:58Z",
       "image": null,
-      "score": 10.6
+      "score": 10.06
     },
     {
       "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -152,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:25:48Z",
       "image": null,
-      "score": 10.53
+      "score": 10.0
     },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -160,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-18T19:20:57Z",
       "image": null,
-      "score": 10.52
+      "score": 10.0
     },
     {
       "title": "How managers can coach their teams as AI changes the job",
