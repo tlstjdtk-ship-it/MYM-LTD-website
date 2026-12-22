@@ -1,22 +1,78 @@
 {
-  "updated_at_utc": "2026-12-22T15:44:10.446408Z",
+  "updated_at_utc": "2026-12-22T21:21:45.104695Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-22T21:18:00Z",
+      "image": "https://images.mktw.net/im-02343593",
+      "score": 35.99
+    },
+    {
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T21:06:10Z",
+      "image": null,
+      "score": 35.97
+    },
     {
       "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "source": "CNBC",
-      "published_at": "2026-12-22T15:37:27Z",
+      "published_at": "2026-12-22T21:02:42Z",
       "image": null,
-      "score": 35.99
+      "score": 35.96
     },
     {
-      "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
-      "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T20:56:26Z",
+      "image": null,
+      "score": 35.95
+    },
+    {
+      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+      "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-22T14:00:00Z",
-      "image": "https://images.mktw.net/im-50688331",
-      "score": 35.78
+      "published_at": "2026-12-22T21:00:00Z",
+      "image": "https://images.mktw.net/im-30373098",
+      "score": 35.95
+    },
+    {
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T20:17:23Z",
+      "image": null,
+      "score": 35.87
+    },
+    {
+      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+      "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-22T20:19:00Z",
+      "image": "https://images.mktw.net/im-50342742",
+      "score": 35.87
+    },
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-22T18:10:00Z",
+      "image": "https://images.mktw.net/im-03914561",
+      "score": 35.6
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T17:04:39Z",
+      "image": null,
+      "score": 35.46
     },
     {
       "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -24,15 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T23:25:01Z",
       "image": null,
-      "score": 33.96
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T22:08:11Z",
-      "image": null,
-      "score": 33.8
+      "score": 33.26
     },
     {
       "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -40,15 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T20:09:14Z",
       "image": null,
-      "score": 33.55
-    },
-    {
-      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T19:52:12Z",
-      "image": null,
-      "score": 33.52
+      "score": 32.85
     },
     {
       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
@@ -56,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T15:09:00Z",
       "image": null,
-      "score": 32.93
+      "score": 32.22
     },
     {
       "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
@@ -64,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T13:15:01Z",
       "image": null,
-      "score": 32.69
+      "score": 31.99
     },
     {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
@@ -72,15 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T03:38:01Z",
       "image": null,
-      "score": 31.49
-    },
-    {
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "source": "CNBC",
-      "published_at": "2026-12-20T20:06:14Z",
-      "image": null,
-      "score": 30.55
+      "score": 30.78
     },
     {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -91,10 +123,10 @@
       "score": 30.0
     },
     {
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "source": "CNBC",
-      "published_at": "2026-12-19T18:19:58Z",
+      "published_at": "2026-12-20T20:06:14Z",
       "image": null,
       "score": 30.0
     },
@@ -102,25 +134,57 @@
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "source": "CNBC",
-      "published_at": "2026-12-22T15:04:08Z",
+      "published_at": "2026-12-22T21:20:19Z",
       "image": null,
-      "score": 15.92
+      "score": 16.0
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-22T14:45:00Z",
+      "published_at": "2026-12-22T21:00:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.88
+      "score": 15.95
     },
     {
-      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
       "source": "CNBC",
-      "published_at": "2026-12-22T14:06:24Z",
+      "published_at": "2026-12-22T19:55:42Z",
       "image": null,
-      "score": 15.8
+      "score": 15.82
+    },
+    {
+      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T19:14:27Z",
+      "image": null,
+      "score": 15.73
+    },
+    {
+      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T18:18:48Z",
+      "image": null,
+      "score": 15.62
+    },
+    {
+      "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+      "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T16:46:50Z",
+      "image": null,
+      "score": 15.43
+    },
+    {
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T16:32:32Z",
+      "image": null,
+      "score": 15.4
     },
     {
       "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
@@ -128,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T13:12:44Z",
       "image": null,
-      "score": 15.68
+      "score": 14.98
     },
     {
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -136,15 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T12:36:52Z",
       "image": null,
-      "score": 15.61
-    },
-    {
-      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "source": "CNBC",
-      "published_at": "2026-12-22T08:03:00Z",
-      "image": null,
-      "score": 15.04
+      "score": 14.91
     },
     {
       "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
@@ -152,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T02:53:49Z",
       "image": null,
-      "score": 14.4
+      "score": 13.69
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -160,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T02:48:32Z",
       "image": null,
-      "score": 14.38
+      "score": 13.68
     },
     {
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -168,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T00:32:05Z",
       "image": null,
-      "score": 14.1
+      "score": 13.4
     },
     {
       "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -176,7 +232,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T18:27:13Z",
       "image": null,
-      "score": 13.34
+      "score": 12.64
     },
     {
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -184,7 +240,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T15:16:25Z",
       "image": null,
-      "score": 12.94
+      "score": 12.24
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -192,7 +248,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T12:26:24Z",
       "image": null,
-      "score": 12.59
+      "score": 11.88
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -200,7 +256,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T19:30:58Z",
       "image": null,
-      "score": 10.47
+      "score": 10.0
     }
   ]
 }
