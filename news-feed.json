@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T01:16:35.746334Z",
+  "updated_at_utc": "2026-12-22T07:53:29.073414Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T23:25:01Z",
       "image": null,
-      "score": 35.77
+      "score": 34.94
     },
     {
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T22:08:11Z",
       "image": null,
-      "score": 35.61
+      "score": 34.78
     },
     {
       "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
@@ -24,7 +24,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-21T22:07:00Z",
       "image": "https://images.mktw.net/im-81977171",
-      "score": 35.61
+      "score": 34.78
     },
     {
       "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -32,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T20:09:14Z",
       "image": null,
-      "score": 35.36
+      "score": 34.53
     },
     {
       "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
@@ -40,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T19:52:12Z",
       "image": null,
-      "score": 35.32
+      "score": 34.5
     },
     {
       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
@@ -48,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T15:09:00Z",
       "image": null,
-      "score": 34.73
+      "score": 33.91
     },
     {
       "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
@@ -56,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T13:15:01Z",
       "image": null,
-      "score": 34.5
+      "score": 33.67
     },
     {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
@@ -64,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T03:38:01Z",
       "image": null,
-      "score": 33.29
+      "score": 32.47
     },
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -72,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T20:06:14Z",
       "image": null,
-      "score": 32.35
+      "score": 31.53
     },
     {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -80,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T12:45:45Z",
       "image": null,
-      "score": 31.44
+      "score": 30.61
     },
     {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -91,20 +91,36 @@
       "score": 30.0
     },
     {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "SAP looks to play catchup in AI with Pigment purchase",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
       "source": "CNBC",
-      "published_at": "2026-12-22T00:32:05Z",
+      "published_at": "2026-12-22T07:34:33Z",
       "image": null,
-      "score": 15.91
+      "score": 15.96
     },
     {
       "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
       "source": "CNBC",
-      "published_at": "2026-12-21T23:37:11Z",
+      "published_at": "2026-12-22T02:53:49Z",
       "image": null,
-      "score": 15.79
+      "score": 15.38
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T02:48:32Z",
+      "image": null,
+      "score": 15.36
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T00:32:05Z",
+      "image": null,
+      "score": 15.08
     },
     {
       "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
@@ -112,7 +128,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-21T21:47:00Z",
       "image": "https://images.mktw.net/im-67489996",
-      "score": 15.56
+      "score": 14.74
     },
     {
       "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
@@ -120,7 +136,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-21T21:32:00Z",
       "image": "https://images.mktw.net/im-94248093",
-      "score": 15.53
+      "score": 14.71
     },
     {
       "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
@@ -128,7 +144,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-21T21:30:00Z",
       "image": "https://images.mktw.net/im-91920328",
-      "score": 15.53
+      "score": 14.7
     },
     {
       "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
@@ -136,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T21:07:17Z",
       "image": null,
-      "score": 15.48
+      "score": 14.65
     },
     {
       "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
@@ -144,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T20:03:45Z",
       "image": null,
-      "score": 15.35
+      "score": 14.52
     },
     {
       "title": "How wealthy investors use stock market volatility to save on taxes",
@@ -152,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T19:09:18Z",
       "image": null,
-      "score": 15.23
+      "score": 14.41
     },
     {
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -160,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T18:45:08Z",
       "image": null,
-      "score": 15.18
+      "score": 14.36
     },
     {
       "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -168,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T18:27:13Z",
       "image": null,
-      "score": 15.15
+      "score": 14.32
     },
     {
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -176,15 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T15:16:25Z",
       "image": null,
-      "score": 14.75
-    },
-    {
-      "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T14:15:01Z",
-      "image": null,
-      "score": 14.62
+      "score": 13.92
     },
     {
       "title": "Duke signs jersey patch deal with AI startup Serval",
@@ -192,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T14:00:02Z",
       "image": null,
-      "score": 14.59
+      "score": 13.76
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -200,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T12:26:24Z",
       "image": null,
-      "score": 14.4
+      "score": 13.57
     },
     {
       "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
@@ -208,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T10:29:41Z",
       "image": null,
-      "score": 14.15
+      "score": 13.33
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -216,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T19:30:58Z",
       "image": null,
-      "score": 12.28
+      "score": 11.45
     },
     {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
