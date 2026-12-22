@@ -1,14 +1,54 @@
 {
-  "updated_at_utc": "2026-12-21T18:49:09.489098Z",
+  "updated_at_utc": "2026-12-22T01:16:35.746334Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T23:25:01Z",
+      "image": null,
+      "score": 35.77
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T22:08:11Z",
+      "image": null,
+      "score": 35.61
+    },
+    {
+      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-21T22:07:00Z",
+      "image": "https://images.mktw.net/im-81977171",
+      "score": 35.61
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T20:09:14Z",
+      "image": null,
+      "score": 35.36
+    },
+    {
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T19:52:12Z",
+      "image": null,
+      "score": 35.32
+    },
     {
       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
       "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
       "source": "CNBC",
       "published_at": "2026-12-21T15:09:00Z",
       "image": null,
-      "score": 35.54
+      "score": 34.73
     },
     {
       "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
@@ -16,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T13:15:01Z",
       "image": null,
-      "score": 35.3
+      "score": 34.5
     },
     {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
@@ -24,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T03:38:01Z",
       "image": null,
-      "score": 34.1
+      "score": 33.29
     },
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -32,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T20:06:14Z",
       "image": null,
-      "score": 33.16
+      "score": 32.35
     },
     {
       "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -40,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-20T12:45:45Z",
       "image": null,
-      "score": 32.24
+      "score": 31.44
     },
     {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -51,12 +91,76 @@
       "score": 30.0
     },
     {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T00:32:05Z",
+      "image": null,
+      "score": 15.91
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T23:37:11Z",
+      "image": null,
+      "score": 15.79
+    },
+    {
+      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-21T21:47:00Z",
+      "image": "https://images.mktw.net/im-67489996",
+      "score": 15.56
+    },
+    {
+      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-21T21:32:00Z",
+      "image": "https://images.mktw.net/im-94248093",
+      "score": 15.53
+    },
+    {
+      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-21T21:30:00Z",
+      "image": "https://images.mktw.net/im-91920328",
+      "score": 15.53
+    },
+    {
+      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T21:07:17Z",
+      "image": null,
+      "score": 15.48
+    },
+    {
+      "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T20:03:45Z",
+      "image": null,
+      "score": 15.35
+    },
+    {
+      "title": "How wealthy investors use stock market volatility to save on taxes",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T19:09:18Z",
+      "image": null,
+      "score": 15.23
+    },
+    {
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
       "source": "CNBC",
       "published_at": "2026-12-21T18:45:08Z",
       "image": null,
-      "score": 15.99
+      "score": 15.18
     },
     {
       "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -64,63 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T18:27:13Z",
       "image": null,
-      "score": 15.95
-    },
-    {
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-21T18:02:00Z",
-      "image": "https://images.mktw.net/im-91920328",
-      "score": 15.9
-    },
-    {
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-21T17:39:00Z",
-      "image": "https://images.mktw.net/im-94248093",
-      "score": 15.85
-    },
-    {
-      "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-      "url": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-21T17:32:00Z",
-      "image": "https://images.mktw.net/im-89203293",
-      "score": 15.84
-    },
-    {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-21T17:21:00Z",
-      "image": "https://images.mktw.net/im-27939126",
-      "score": 15.82
-    },
-    {
-      "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T17:05:01Z",
-      "image": null,
-      "score": 15.78
-    },
-    {
-      "title": "How wealthy investors use stock-market volatility to save on taxes",
-      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T16:05:52Z",
-      "image": null,
-      "score": 15.66
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T15:53:48Z",
-      "image": null,
-      "score": 15.63
+      "score": 15.15
     },
     {
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -128,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T15:16:25Z",
       "image": null,
-      "score": 15.56
+      "score": 14.75
     },
     {
       "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
@@ -136,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T14:15:01Z",
       "image": null,
-      "score": 15.43
+      "score": 14.62
     },
     {
       "title": "Duke signs jersey patch deal with AI startup Serval",
@@ -144,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T14:00:02Z",
       "image": null,
-      "score": 15.4
+      "score": 14.59
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -152,7 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T12:26:24Z",
       "image": null,
-      "score": 15.2
+      "score": 14.4
     },
     {
       "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
@@ -160,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-21T10:29:41Z",
       "image": null,
-      "score": 14.96
+      "score": 14.15
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -168,61 +216,13 @@
       "source": "CNBC",
       "published_at": "2026-12-20T19:30:58Z",
       "image": null,
-      "score": 13.09
+      "score": 12.28
     },
     {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "source": "CNBC",
       "published_at": "2026-12-19T14:59:19Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T21:26:06Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T22:13:40Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T19:58:58Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T19:25:48Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T19:20:57Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "CNBC",
-      "published_at": "2026-12-18T21:27:34Z",
       "image": null,
       "score": 10.0
     }
