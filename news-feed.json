@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T01:45:26.200673Z",
+  "updated_at_utc": "2026-12-24T08:38:41.908168Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,15 +8,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T21:37:12Z",
       "image": null,
-      "score": 35.48
-    },
-    {
-      "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T21:10:57Z",
-      "image": null,
-      "score": 35.43
+      "score": 34.62
     },
     {
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -24,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T17:10:38Z",
       "image": null,
-      "score": 34.93
+      "score": 34.07
     },
     {
       "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
@@ -32,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T08:46:15Z",
       "image": null,
-      "score": 33.88
+      "score": 33.02
     },
     {
       "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
@@ -40,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T23:24:32Z",
       "image": null,
-      "score": 32.71
+      "score": 31.85
     },
     {
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -48,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T17:04:39Z",
       "image": null,
-      "score": 31.92
+      "score": 31.05
     },
     {
       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
@@ -75,12 +67,44 @@
       "score": 30.0
     },
     {
-      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-24T08:03:00Z",
+      "image": "https://images.mktw.net/im-19985744",
+      "score": 15.93
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "source": "CNBC",
-      "published_at": "2026-12-21T13:15:01Z",
+      "published_at": "2026-12-24T06:41:17Z",
       "image": null,
-      "score": 30.0
+      "score": 15.76
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "source": "CNBC",
+      "published_at": "2026-12-24T06:07:43Z",
+      "image": null,
+      "score": 15.69
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "CNBC",
+      "published_at": "2026-12-24T06:00:02Z",
+      "image": null,
+      "score": 15.67
+    },
+    {
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-24T02:52:00Z",
+      "image": "https://images.mktw.net/im-79369983",
+      "score": 15.28
     },
     {
       "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
@@ -88,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T23:58:09Z",
       "image": null,
-      "score": 15.78
+      "score": 14.92
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -96,15 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T22:12:49Z",
       "image": null,
-      "score": 15.56
-    },
-    {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-23T22:03:00Z",
-      "image": "https://images.mktw.net/im-19985744",
-      "score": 15.54
+      "score": 14.7
     },
     {
       "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -112,7 +128,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-23T21:44:00Z",
       "image": "https://images.mktw.net/im-44720228",
-      "score": 15.5
+      "score": 14.64
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -120,7 +136,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-23T21:30:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.47
+      "score": 14.61
     },
     {
       "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
@@ -128,7 +144,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-23T21:22:00Z",
       "image": "https://images.mktw.net/im-84333710",
-      "score": 15.45
+      "score": 14.59
     },
     {
       "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
@@ -136,7 +152,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T20:23:56Z",
       "image": null,
-      "score": 15.33
+      "score": 14.47
     },
     {
       "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
@@ -144,7 +160,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T16:22:33Z",
       "image": null,
-      "score": 14.83
+      "score": 13.97
     },
     {
       "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -152,7 +168,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T16:04:16Z",
       "image": null,
-      "score": 14.79
+      "score": 13.93
     },
     {
       "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -160,7 +176,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T12:00:01Z",
       "image": null,
-      "score": 14.28
+      "score": 13.42
     },
     {
       "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
@@ -168,7 +184,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T11:06:44Z",
       "image": null,
-      "score": 14.17
+      "score": 13.31
     },
     {
       "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
@@ -176,7 +192,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T04:45:19Z",
       "image": null,
-      "score": 13.37
+      "score": 12.51
     },
     {
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -184,15 +200,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T21:20:19Z",
       "image": null,
-      "score": 12.45
-    },
-    {
-      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-      "source": "CNBC",
-      "published_at": "2026-12-22T19:55:42Z",
-      "image": null,
-      "score": 12.27
+      "score": 11.59
     },
     {
       "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
@@ -200,7 +208,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T18:18:48Z",
       "image": null,
-      "score": 12.07
+      "score": 11.21
     },
     {
       "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
@@ -208,7 +216,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T16:32:32Z",
       "image": null,
-      "score": 11.85
+      "score": 10.99
     },
     {
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -216,7 +224,7 @@
       "source": "CNBC",
       "published_at": "2026-12-22T12:36:52Z",
       "image": null,
-      "score": 11.36
+      "score": 10.5
     },
     {
       "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
