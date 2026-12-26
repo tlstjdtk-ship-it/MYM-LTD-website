@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T21:29:30.011075Z",
+  "updated_at_utc": "2026-12-26T01:33:30.204042Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "CNBC",
       "published_at": "2026-12-23T21:37:12Z",
       "image": null,
-      "score": 30.02
+      "score": 30.0
     },
     {
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -27,14 +27,6 @@
       "score": 30.0
     },
     {
-      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "source": "CNBC",
-      "published_at": "2026-12-22T23:24:32Z",
-      "image": null,
-      "score": 30.0
-    },
-    {
       "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
       "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
       "source": "CNBC",
@@ -48,7 +40,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-25T20:30:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.88
+      "score": 15.37
     },
     {
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -56,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T12:00:01Z",
       "image": null,
-      "score": 14.81
+      "score": 14.31
     },
     {
       "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
@@ -64,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T01:00:01Z",
       "image": null,
-      "score": 13.44
+      "score": 12.93
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -72,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T00:22:25Z",
       "image": null,
-      "score": 13.36
+      "score": 12.85
     },
     {
       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
@@ -80,7 +72,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-24T21:03:00Z",
       "image": "https://images.mktw.net/im-29429589",
-      "score": 12.94
+      "score": 12.44
     },
     {
       "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
@@ -88,7 +80,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-24T21:00:00Z",
       "image": "https://images.mktw.net/im-84333710",
-      "score": 12.94
+      "score": 12.43
     },
     {
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -96,7 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-24T16:34:28Z",
       "image": null,
-      "score": 12.39
+      "score": 11.88
     },
     {
       "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -104,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-24T06:41:17Z",
       "image": null,
-      "score": 11.15
+      "score": 10.64
     },
     {
       "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -112,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-24T06:07:43Z",
       "image": null,
-      "score": 11.08
+      "score": 10.57
     },
     {
       "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
@@ -120,29 +112,21 @@
       "source": "CNBC",
       "published_at": "2026-12-24T06:00:02Z",
       "image": null,
-      "score": 11.06
-    },
-    {
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T23:58:09Z",
-      "image": null,
-      "score": 10.31
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T22:12:49Z",
-      "image": null,
-      "score": 10.09
+      "score": 10.56
     },
     {
       "title": "Republicans are losing faith in the economy under Trump, surveys show",
       "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
       "source": "CNBC",
       "published_at": "2026-12-23T15:03:18Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "CNBC",
+      "published_at": "2026-12-23T22:12:49Z",
       "image": null,
       "score": 10.0
     },
@@ -167,6 +151,14 @@
       "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
       "source": "CNBC",
       "published_at": "2026-12-23T16:22:33Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "source": "CNBC",
+      "published_at": "2026-12-23T23:58:09Z",
       "image": null,
       "score": 10.0
     },
