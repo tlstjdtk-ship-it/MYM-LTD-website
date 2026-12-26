@@ -1,15 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T14:49:19.784271Z",
+  "updated_at_utc": "2026-12-26T19:21:19.190453Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
-    {
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-26T13:01:00Z",
-      "image": "https://images.mktw.net/im-54187033",
-      "score": 35.77
-    },
     {
       "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
       "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
@@ -19,20 +11,12 @@
       "score": 30.0
     },
     {
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T17:10:38Z",
-      "image": null,
-      "score": 30.0
-    },
-    {
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T15:16:06Z",
-      "image": null,
-      "score": 30.0
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-26T18:45:00Z",
+      "image": "https://images.mktw.net/im-88436405",
+      "score": 15.92
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -40,15 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 14.9
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-25T20:30:00Z",
-      "image": "https://images.mktw.net/im-88436405",
-      "score": 13.71
+      "score": 14.33
     },
     {
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -56,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T12:00:01Z",
       "image": null,
-      "score": 12.65
+      "score": 12.08
     },
     {
       "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
@@ -64,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T01:00:01Z",
       "image": null,
-      "score": 11.27
+      "score": 10.71
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -72,23 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T00:22:25Z",
       "image": null,
-      "score": 11.19
-    },
-    {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC",
-      "published_at": "2026-12-24T16:34:28Z",
-      "image": null,
-      "score": 10.22
-    },
-    {
-      "title": "Republicans are losing faith in the economy under Trump, surveys show",
-      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T15:03:18Z",
-      "image": null,
-      "score": 10.0
+      "score": 10.63
     },
     {
       "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -123,10 +83,10 @@
       "score": 10.0
     },
     {
-      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "source": "CNBC",
-      "published_at": "2026-12-23T16:22:33Z",
+      "published_at": "2026-12-24T16:34:28Z",
       "image": null,
       "score": 10.0
     },
@@ -135,14 +95,6 @@
       "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
       "source": "CNBC",
       "published_at": "2026-12-23T23:58:09Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T16:04:16Z",
       "image": null,
       "score": 10.0
     }
