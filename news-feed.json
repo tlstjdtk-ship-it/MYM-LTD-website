@@ -1,14 +1,46 @@
 {
-  "updated_at_utc": "2026-12-27T09:18:40.320082Z",
+  "updated_at_utc": "2026-12-27T16:30:19.775687Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-27T14:00:00Z",
+      "image": "https://images.mktw.net/im-04397955",
+      "score": 35.69
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-26T18:45:00Z",
+      "published_at": "2026-12-27T15:30:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 14.18
+      "score": 15.87
+    },
+    {
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-27T15:25:00Z",
+      "image": "https://images.mktw.net/im-19513598",
+      "score": 15.86
+    },
+    {
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "source": "CNBC",
+      "published_at": "2026-12-27T14:17:41Z",
+      "image": null,
+      "score": 15.72
+    },
+    {
+      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-27T13:15:00Z",
+      "image": "https://images.mktw.net/im-30282472",
+      "score": 15.59
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -16,15 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 12.59
-    },
-    {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "source": "CNBC",
-      "published_at": "2026-12-25T12:00:01Z",
-      "image": null,
-      "score": 10.34
+      "score": 11.69
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -39,6 +63,14 @@
       "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
       "source": "CNBC",
       "published_at": "2026-12-25T01:00:01Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC",
+      "published_at": "2026-12-25T12:00:01Z",
       "image": null,
       "score": 10.0
     },
