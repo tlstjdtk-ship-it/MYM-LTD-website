@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T16:30:19.775687Z",
+  "updated_at_utc": "2026-12-27T20:55:22.679130Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,15 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T14:00:00Z",
       "image": "https://images.mktw.net/im-04397955",
-      "score": 35.69
+      "score": 35.13
+    },
+    {
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-27T18:29:00Z",
+      "image": "https://images.mktw.net/im-70688151",
+      "score": 15.7
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -16,7 +24,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T15:30:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.87
+      "score": 15.32
     },
     {
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -24,7 +32,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T15:25:00Z",
       "image": "https://images.mktw.net/im-19513598",
-      "score": 15.86
+      "score": 15.31
     },
     {
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
@@ -32,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-27T14:17:41Z",
       "image": null,
-      "score": 15.72
+      "score": 15.17
     },
     {
       "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
@@ -40,7 +48,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T13:15:00Z",
       "image": "https://images.mktw.net/im-30282472",
-      "score": 15.59
+      "score": 15.04
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -48,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 11.69
+      "score": 11.13
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -71,14 +79,6 @@
       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
       "source": "CNBC",
       "published_at": "2026-12-25T12:00:01Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC",
-      "published_at": "2026-12-24T16:34:28Z",
       "image": null,
       "score": 10.0
     }
