@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T02:24:29.146777Z",
+  "updated_at_utc": "2026-12-27T09:18:40.320082Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-26T18:45:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.04
+      "score": 14.18
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 13.45
+      "score": 12.59
     },
     {
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -24,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T12:00:01Z",
       "image": null,
-      "score": 11.2
+      "score": 10.34
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -39,30 +39,6 @@
       "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
       "source": "CNBC",
       "published_at": "2026-12-25T01:00:01Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "source": "CNBC",
-      "published_at": "2026-12-24T06:07:43Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "source": "CNBC",
-      "published_at": "2026-12-24T06:00:02Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "source": "CNBC",
-      "published_at": "2026-12-24T06:41:17Z",
       "image": null,
       "score": 10.0
     },
