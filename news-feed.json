@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T22:57:54.658204Z",
+  "updated_at_utc": "2026-12-27T02:24:29.146777Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-26T18:45:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.47
+      "score": 15.04
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 13.88
+      "score": 13.45
     },
     {
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -24,15 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-25T12:00:01Z",
       "image": null,
-      "score": 11.63
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-25T01:00:01Z",
-      "image": null,
-      "score": 10.25
+      "score": 11.2
     },
     {
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -40,7 +32,15 @@
       "source": "CNBC",
       "published_at": "2026-12-25T00:22:25Z",
       "image": null,
-      "score": 10.18
+      "score": 10.0
+    },
+    {
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC",
+      "published_at": "2026-12-25T01:00:01Z",
+      "image": null,
+      "score": 10.0
     },
     {
       "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -71,14 +71,6 @@
       "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "source": "CNBC",
       "published_at": "2026-12-24T16:34:28Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "source": "CNBC",
-      "published_at": "2026-12-23T23:58:09Z",
       "image": null,
       "score": 10.0
     }
