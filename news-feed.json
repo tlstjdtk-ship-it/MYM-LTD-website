@@ -1,14 +1,38 @@
 {
-  "updated_at_utc": "2026-12-28T00:52:07.386281Z",
+  "updated_at_utc": "2026-12-28T07:55:47.134188Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC",
+      "published_at": "2026-12-28T04:04:59Z",
+      "image": null,
+      "score": 35.52
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC",
+      "published_at": "2026-12-28T02:29:02Z",
+      "image": null,
+      "score": 35.32
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC",
+      "published_at": "2026-12-28T03:51:54Z",
+      "image": null,
+      "score": 15.49
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published_at": "2026-12-28T00:30:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.95
+      "score": 15.07
     },
     {
       "title": "2 big things we're watching in the stock market in the week ahead",
@@ -16,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-27T22:30:10Z",
       "image": null,
-      "score": 15.7
+      "score": 14.82
     },
     {
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
@@ -24,7 +48,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T18:29:00Z",
       "image": "https://images.mktw.net/im-70688151",
-      "score": 15.2
+      "score": 14.32
     },
     {
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -32,7 +56,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T15:25:00Z",
       "image": "https://images.mktw.net/im-19513598",
-      "score": 14.82
+      "score": 13.94
     },
     {
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
@@ -40,21 +64,13 @@
       "source": "CNBC",
       "published_at": "2026-12-27T14:17:41Z",
       "image": null,
-      "score": 14.68
+      "score": 13.8
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
-      "image": null,
-      "score": 10.64
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-25T01:00:01Z",
       "image": null,
       "score": 10.0
     },
