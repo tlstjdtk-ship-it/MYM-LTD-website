@@ -1,14 +1,22 @@
 {
-  "updated_at_utc": "2026-12-27T20:55:22.679130Z",
+  "updated_at_utc": "2026-12-28T00:52:07.386281Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-27T14:00:00Z",
-      "image": "https://images.mktw.net/im-04397955",
-      "score": 35.13
+      "published_at": "2026-12-28T00:30:00Z",
+      "image": "https://images.mktw.net/im-88436405",
+      "score": 15.95
+    },
+    {
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC",
+      "published_at": "2026-12-27T22:30:10Z",
+      "image": null,
+      "score": 15.7
     },
     {
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
@@ -16,15 +24,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T18:29:00Z",
       "image": "https://images.mktw.net/im-70688151",
-      "score": 15.7
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-27T15:30:00Z",
-      "image": "https://images.mktw.net/im-88436405",
-      "score": 15.32
+      "score": 15.2
     },
     {
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -32,7 +32,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-27T15:25:00Z",
       "image": "https://images.mktw.net/im-19513598",
-      "score": 15.31
+      "score": 14.82
     },
     {
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
@@ -40,15 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-27T14:17:41Z",
       "image": null,
-      "score": 15.17
-    },
-    {
-      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-      "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-27T13:15:00Z",
-      "image": "https://images.mktw.net/im-30282472",
-      "score": 15.04
+      "score": 14.68
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -56,15 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-26T06:00:01Z",
       "image": null,
-      "score": 11.13
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "source": "CNBC",
-      "published_at": "2026-12-25T00:22:25Z",
-      "image": null,
-      "score": 10.0
+      "score": 10.64
     },
     {
       "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
