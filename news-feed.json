@@ -1,14 +1,22 @@
 {
-  "updated_at_utc": "2026-12-29T17:50:49.681215Z",
+  "updated_at_utc": "2026-12-29T23:23:42.653796Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-29T21:12:00Z",
+      "image": "https://images.mktw.net/im-01060620",
+      "score": 35.73
+    },
     {
       "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
       "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published_at": "2026-12-29T17:26:00Z",
       "image": "https://images.mktw.net/im-22117393",
-      "score": 35.95
+      "score": 35.25
     },
     {
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -16,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T17:16:45Z",
       "image": null,
-      "score": 32.93
+      "score": 32.24
     },
     {
       "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
@@ -24,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T16:59:21Z",
       "image": null,
-      "score": 32.89
+      "score": 32.2
     },
     {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -32,15 +40,31 @@
       "source": "CNBC",
       "published_at": "2026-12-28T14:33:25Z",
       "image": null,
-      "score": 32.59
+      "score": 31.9
     },
     {
-      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-29T23:11:00Z",
+      "image": "https://images.mktw.net/im-22719879",
+      "score": 15.97
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "source": "CNBC",
-      "published_at": "2026-12-29T16:56:12Z",
+      "published_at": "2026-12-29T21:08:46Z",
       "image": null,
-      "score": 15.89
+      "score": 15.72
+    },
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-29T18:43:00Z",
+      "image": "https://images.mktw.net/im-73287394",
+      "score": 15.42
     },
     {
       "title": "Amazon shares are doing something unusual",
@@ -48,7 +72,15 @@
       "source": "CNBC",
       "published_at": "2026-12-29T16:55:33Z",
       "image": null,
-      "score": 15.88
+      "score": 15.19
+    },
+    {
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "source": "CNBC",
+      "published_at": "2026-12-29T16:56:12Z",
+      "image": null,
+      "score": 15.19
     },
     {
       "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -56,15 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-29T16:16:00Z",
       "image": null,
-      "score": 15.8
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "source": "CNBC",
-      "published_at": "2026-12-29T16:11:44Z",
-      "image": null,
-      "score": 15.79
+      "score": 15.11
     },
     {
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
@@ -72,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-29T12:03:33Z",
       "image": null,
-      "score": 15.28
+      "score": 14.58
     },
     {
       "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
@@ -80,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-29T04:42:42Z",
       "image": null,
-      "score": 14.36
+      "score": 13.66
     },
     {
       "title": "The housing market is still struggling, but prices keep rising. Here's why",
@@ -88,7 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T19:56:55Z",
       "image": null,
-      "score": 13.26
+      "score": 12.57
     },
     {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -96,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T17:31:11Z",
       "image": null,
-      "score": 12.96
+      "score": 12.27
     },
     {
       "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
@@ -104,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T11:00:01Z",
       "image": null,
-      "score": 12.14
+      "score": 11.45
     },
     {
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -112,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-28T03:51:54Z",
       "image": null,
-      "score": 11.25
+      "score": 10.56
     },
     {
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
