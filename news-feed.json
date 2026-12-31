@@ -1,14 +1,30 @@
 {
-  "updated_at_utc": "2026-12-31T07:14:23.755822Z",
+  "updated_at_utc": "2026-12-31T15:38:50.015161Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
+    {
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "source": "CNBC",
+      "published_at": "2026-12-31T13:11:15Z",
+      "image": null,
+      "score": 35.69
+    },
     {
       "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "source": "CNBC",
       "published_at": "2026-12-30T21:17:47Z",
       "image": null,
-      "score": 34.76
+      "score": 33.71
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC",
+      "published_at": "2026-12-30T19:43:41Z",
+      "image": null,
+      "score": 33.51
     },
     {
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -19,28 +35,60 @@
       "score": 30.0
     },
     {
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "source": "CNBC",
+      "published_at": "2026-12-31T15:27:24Z",
+      "image": null,
+      "score": 15.98
+    },
+    {
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "source": "CNBC",
+      "published_at": "2026-12-31T15:12:39Z",
+      "image": null,
+      "score": 15.95
+    },
+    {
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-31T15:03:00Z",
+      "image": "https://images.mktw.net/im-63047451",
+      "score": 15.93
+    },
+    {
+      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+      "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2026-12-31T14:46:00Z",
+      "image": "https://images.mktw.net/im-42289524",
+      "score": 15.89
+    },
+    {
       "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
       "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-31T05:01:00Z",
+      "published_at": "2026-12-31T14:27:00Z",
       "image": "https://images.mktw.net/im-59909071",
-      "score": 15.72
+      "score": 15.85
     },
     {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published_at": "2026-12-30T22:42:00Z",
-      "image": "https://images.mktw.net/im-58440195",
-      "score": 14.93
+      "published_at": "2026-12-31T14:14:00Z",
+      "image": "https://images.mktw.net/im-14624165",
+      "score": 15.82
     },
     {
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-30T20:11:00Z",
-      "image": "https://images.mktw.net/im-80329667",
-      "score": 14.62
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "source": "CNBC",
+      "published_at": "2026-12-31T14:07:36Z",
+      "image": null,
+      "score": 15.81
     },
     {
       "title": "Prediction market traders are split on rate outlook for 2027",
@@ -48,15 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:47:49Z",
       "image": null,
-      "score": 14.57
-    },
-    {
-      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T19:43:26Z",
-      "image": null,
-      "score": 14.56
+      "score": 13.52
     },
     {
       "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -64,7 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T18:24:15Z",
       "image": null,
-      "score": 14.4
+      "score": 13.34
     },
     {
       "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
@@ -72,15 +112,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T18:14:38Z",
       "image": null,
-      "score": 14.38
-    },
-    {
-      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T16:35:48Z",
-      "image": null,
-      "score": 14.17
+      "score": 13.32
     },
     {
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
@@ -88,7 +120,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T07:50:23Z",
       "image": null,
-      "score": 13.07
+      "score": 12.02
     },
     {
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -96,7 +128,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T04:51:27Z",
       "image": null,
-      "score": 12.7
+      "score": 11.65
     },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -104,7 +136,7 @@
       "source": "CNBC",
       "published_at": "2026-12-29T21:08:46Z",
       "image": null,
-      "score": 11.74
+      "score": 10.69
     },
     {
       "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -112,7 +144,7 @@
       "source": "CNBC",
       "published_at": "2026-12-29T16:16:00Z",
       "image": null,
-      "score": 11.13
+      "score": 10.08
     },
     {
       "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
