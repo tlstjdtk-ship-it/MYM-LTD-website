@@ -1,133 +1,133 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-31 03:42",
-  "as_of": "2026-12-30",
+  "updated_at_utc": "2027-01-01 03:49",
+  "as_of": "2026-12-31",
   "instruments": [
     {
       "symbol": "SPY",
       "name": "S&P 500 ETF",
-      "close": 729.61,
-      "change_pct": -0.9,
+      "close": 723.41,
+      "change_pct": -0.85,
       "above_ma20": true,
       "above_ma50": false
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq 100 ETF",
-      "close": 669.63,
-      "change_pct": -0.75,
+      "close": 662.52,
+      "change_pct": -1.06,
       "above_ma20": true,
       "above_ma50": false
     },
     {
       "symbol": "DIA",
       "name": "Dow ETF",
-      "close": 498.8,
-      "change_pct": -0.99,
-      "above_ma20": true,
+      "close": 494.26,
+      "change_pct": -0.91,
+      "above_ma20": false,
       "above_ma50": false
     },
     {
       "symbol": "IWM",
       "name": "Russell 2000 ETF",
-      "close": 262.45,
-      "change_pct": -1.55,
+      "close": 259.94,
+      "change_pct": -0.96,
       "above_ma20": false,
       "above_ma50": false
     }
   ],
   "sectors": [
     {
-      "symbol": "XLV",
-      "name": "Health Care",
-      "close": 180.7,
-      "change_pct": -0.56,
-      "above_ma20": true,
-      "above_ma50": false
-    },
-    {
-      "symbol": "XLY",
-      "name": "Consumer Discretionary",
-      "close": 117.68,
-      "change_pct": -0.62,
-      "above_ma20": true,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLK",
-      "name": "Technology",
-      "close": 165.25,
-      "change_pct": -0.63,
-      "above_ma20": true,
-      "above_ma50": false
-    },
-    {
       "symbol": "XLE",
       "name": "Energy",
-      "close": 62.67,
-      "change_pct": -0.7,
-      "above_ma20": true,
-      "above_ma50": false
-    },
-    {
-      "symbol": "XLI",
-      "name": "Industrials",
-      "close": 167.89,
-      "change_pct": -0.73,
-      "above_ma20": true,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLF",
-      "name": "Financials",
-      "close": 55.43,
-      "change_pct": -0.96,
+      "close": 62.74,
+      "change_pct": 0.11,
       "above_ma20": true,
       "above_ma50": false
     },
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
-      "close": 88.1,
-      "change_pct": -1.28,
-      "above_ma20": false,
-      "above_ma50": false
-    },
-    {
-      "symbol": "XLRE",
-      "name": "Real Estate",
-      "close": 44.29,
-      "change_pct": -1.29,
-      "above_ma20": true,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLC",
-      "name": "Communication Services",
-      "close": 114.5,
-      "change_pct": -1.31,
-      "above_ma20": true,
-      "above_ma50": true
-    },
-    {
-      "symbol": "XLU",
-      "name": "Utilities",
-      "close": 43.0,
-      "change_pct": -1.35,
+      "close": 87.88,
+      "change_pct": -0.25,
       "above_ma20": false,
       "above_ma50": false
     },
     {
       "symbol": "XLB",
       "name": "Materials",
-      "close": 49.13,
-      "change_pct": -1.7,
+      "close": 48.92,
+      "change_pct": -0.43,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLC",
+      "name": "Communication Services",
+      "close": 113.92,
+      "change_pct": -0.51,
+      "above_ma20": true,
+      "above_ma50": true
+    },
+    {
+      "symbol": "XLV",
+      "name": "Health Care",
+      "close": 179.66,
+      "change_pct": -0.58,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLY",
+      "name": "Consumer Discretionary",
+      "close": 116.83,
+      "change_pct": -0.72,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLU",
+      "name": "Utilities",
+      "close": 42.62,
+      "change_pct": -0.88,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLF",
+      "name": "Financials",
+      "close": 54.9,
+      "change_pct": -0.96,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLRE",
+      "name": "Real Estate",
+      "close": 43.7,
+      "change_pct": -1.33,
+      "above_ma20": false,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLK",
+      "name": "Technology",
+      "close": 162.99,
+      "change_pct": -1.37,
+      "above_ma20": true,
+      "above_ma50": false
+    },
+    {
+      "symbol": "XLI",
+      "name": "Industrials",
+      "close": 165.39,
+      "change_pct": -1.49,
       "above_ma20": false,
       "above_ma50": false
     }
   ],
-  "trend_count": 3,
-  "breadth": 0,
+  "trend_count": 2,
+  "breadth": 1,
   "source": "Yahoo Finance daily ETF chart data",
   "method": "Daily return, SMA20, SMA50; ETF proxies"
 }
