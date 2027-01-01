@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T02:35:21.487159Z",
+  "updated_at_utc": "2027-01-01T10:08:39.598142Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-31T20:35:00Z",
       "image": "https://images.mktw.net/im-65317343",
-      "score": 35.25
+      "score": 34.3
     },
     {
       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T19:21:31Z",
       "image": null,
-      "score": 35.1
+      "score": 34.15
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -24,7 +24,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:43:41Z",
       "image": null,
-      "score": 32.14
+      "score": 31.2
     },
     {
       "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -32,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T21:18:13Z",
       "image": null,
-      "score": 15.34
+      "score": 14.39
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -40,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T20:07:56Z",
       "image": null,
-      "score": 15.19
+      "score": 14.25
     },
     {
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -48,7 +48,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-31T18:43:00Z",
       "image": "https://images.mktw.net/im-85447883",
-      "score": 15.02
+      "score": 14.07
     },
     {
       "title": "How the stock market has been transformed heading into 2027",
@@ -56,7 +56,7 @@
       "source": "MarketWatch",
       "published_at": "2026-12-31T18:16:00Z",
       "image": "https://images.mktw.net/im-11712378",
-      "score": 14.96
+      "score": 14.02
     },
     {
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -64,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T18:06:35Z",
       "image": null,
-      "score": 14.94
+      "score": 14.0
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -72,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:45:33Z",
       "image": null,
-      "score": 14.9
+      "score": 13.95
     },
     {
       "title": "What to know before giving personal AI agents access to your data or money",
@@ -80,7 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:00:01Z",
       "image": null,
-      "score": 14.8
+      "score": 13.86
     },
     {
       "title": "Prediction market traders are split on rate outlook for 2027",
@@ -88,7 +88,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:47:49Z",
       "image": null,
-      "score": 12.15
+      "score": 11.21
     },
     {
       "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -96,7 +96,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T18:24:15Z",
       "image": null,
-      "score": 11.98
+      "score": 11.03
     },
     {
       "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
@@ -104,15 +104,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T18:14:38Z",
       "image": null,
-      "score": 11.96
-    },
-    {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T07:50:23Z",
-      "image": null,
-      "score": 10.66
+      "score": 11.01
     },
     {
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -120,7 +112,15 @@
       "source": "CNBC",
       "published_at": "2026-12-30T04:51:27Z",
       "image": null,
-      "score": 10.28
+      "score": 10.0
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "source": "CNBC",
+      "published_at": "2026-12-30T07:50:23Z",
+      "image": null,
+      "score": 10.0
     },
     {
       "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -135,14 +135,6 @@
       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "source": "CNBC",
       "published_at": "2026-12-29T21:08:46Z",
-      "image": null,
-      "score": 10.0
-    },
-    {
-      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-      "source": "CNBC",
-      "published_at": "2026-12-29T04:42:42Z",
       "image": null,
       "score": 10.0
     }
