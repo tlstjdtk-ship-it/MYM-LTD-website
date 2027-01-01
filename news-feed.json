@@ -1,22 +1,14 @@
 {
-  "updated_at_utc": "2027-01-01T10:08:39.598142Z",
+  "updated_at_utc": "2027-01-01T18:26:55.749506Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
-    {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-31T20:35:00Z",
-      "image": "https://images.mktw.net/im-65317343",
-      "score": 34.3
-    },
     {
       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "source": "CNBC",
       "published_at": "2026-12-31T19:21:31Z",
       "image": null,
-      "score": 34.15
+      "score": 33.11
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -24,15 +16,23 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:43:41Z",
       "image": null,
-      "score": 31.2
+      "score": 30.16
     },
     {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2027-01-01T17:45:00Z",
+      "image": "https://images.mktw.net/im-88436405",
+      "score": 15.91
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "source": "CNBC",
-      "published_at": "2026-12-31T21:18:13Z",
+      "published_at": "2027-01-01T17:22:10Z",
       "image": null,
-      "score": 14.39
+      "score": 15.87
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -40,23 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T20:07:56Z",
       "image": null,
-      "score": 14.25
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-31T18:43:00Z",
-      "image": "https://images.mktw.net/im-85447883",
-      "score": 14.07
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published_at": "2026-12-31T18:16:00Z",
-      "image": "https://images.mktw.net/im-11712378",
-      "score": 14.02
+      "score": 13.21
     },
     {
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -64,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T18:06:35Z",
       "image": null,
-      "score": 14.0
+      "score": 12.96
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -72,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:45:33Z",
       "image": null,
-      "score": 13.95
+      "score": 12.91
     },
     {
       "title": "What to know before giving personal AI agents access to your data or money",
@@ -80,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:00:01Z",
       "image": null,
-      "score": 13.86
+      "score": 12.82
     },
     {
       "title": "Prediction market traders are split on rate outlook for 2027",
@@ -88,23 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:47:49Z",
       "image": null,
-      "score": 11.21
-    },
-    {
-      "title": "Google says the Gemini hack was material. It hasn’t said why",
-      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T18:24:15Z",
-      "image": null,
-      "score": 11.03
-    },
-    {
-      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T18:14:38Z",
-      "image": null,
-      "score": 11.01
+      "score": 10.17
     },
     {
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -115,18 +83,26 @@
       "score": 10.0
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
       "source": "CNBC",
-      "published_at": "2026-12-30T07:50:23Z",
+      "published_at": "2026-12-30T18:24:15Z",
       "image": null,
       "score": 10.0
     },
     {
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
       "source": "CNBC",
-      "published_at": "2026-12-29T16:16:00Z",
+      "published_at": "2026-12-30T18:14:38Z",
+      "image": null,
+      "score": 10.0
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "source": "CNBC",
+      "published_at": "2026-12-30T07:50:23Z",
       "image": null,
       "score": 10.0
     },
