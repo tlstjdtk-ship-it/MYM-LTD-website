@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T18:26:55.749506Z",
+  "updated_at_utc": "2027-01-02T00:00:03.831854Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T19:21:31Z",
       "image": null,
-      "score": 33.11
+      "score": 32.42
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -16,7 +16,7 @@
       "source": "CNBC",
       "published_at": "2026-12-30T19:43:41Z",
       "image": null,
-      "score": 30.16
+      "score": 30.0
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -24,7 +24,7 @@
       "source": "MarketWatch",
       "published_at": "2027-01-01T17:45:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.91
+      "score": 15.22
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -32,7 +32,7 @@
       "source": "CNBC",
       "published_at": "2027-01-01T17:22:10Z",
       "image": null,
-      "score": 15.87
+      "score": 15.17
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -40,7 +40,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T20:07:56Z",
       "image": null,
-      "score": 13.21
+      "score": 12.52
     },
     {
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -48,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T18:06:35Z",
       "image": null,
-      "score": 12.96
+      "score": 12.26
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -56,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:45:33Z",
       "image": null,
-      "score": 12.91
+      "score": 12.22
     },
     {
       "title": "What to know before giving personal AI agents access to your data or money",
@@ -64,15 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:00:01Z",
       "image": null,
-      "score": 12.82
-    },
-    {
-      "title": "Prediction market traders are split on rate outlook for 2027",
-      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T19:47:49Z",
-      "image": null,
-      "score": 10.17
+      "score": 12.12
     },
     {
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -99,18 +91,18 @@
       "score": 10.0
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
       "source": "CNBC",
-      "published_at": "2026-12-30T07:50:23Z",
+      "published_at": "2026-12-30T19:47:49Z",
       "image": null,
       "score": 10.0
     },
     {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "source": "CNBC",
-      "published_at": "2026-12-29T21:08:46Z",
+      "published_at": "2026-12-30T07:50:23Z",
       "image": null,
       "score": 10.0
     }
