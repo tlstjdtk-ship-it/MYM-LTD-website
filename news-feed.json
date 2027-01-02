@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T00:00:03.831854Z",
+  "updated_at_utc": "2027-01-02T05:48:55.772254Z",
   "selection": "Editorial relevance and recency; not publisher view counts.",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T19:21:31Z",
       "image": null,
-      "score": 32.42
+      "score": 31.69
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -19,12 +19,28 @@
       "score": 30.0
     },
     {
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T05:01:01Z",
+      "image": null,
+      "score": 15.9
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "2027-01-02T02:26:00Z",
+      "image": "https://images.mktw.net/im-46905603",
+      "score": 15.58
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published_at": "2027-01-01T17:45:00Z",
       "image": "https://images.mktw.net/im-88436405",
-      "score": 15.22
+      "score": 14.49
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -32,7 +48,7 @@
       "source": "CNBC",
       "published_at": "2027-01-01T17:22:10Z",
       "image": null,
-      "score": 15.17
+      "score": 14.44
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -40,7 +56,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T20:07:56Z",
       "image": null,
-      "score": 12.52
+      "score": 11.79
     },
     {
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -48,7 +64,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T18:06:35Z",
       "image": null,
-      "score": 12.26
+      "score": 11.54
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -56,7 +72,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:45:33Z",
       "image": null,
-      "score": 12.22
+      "score": 11.49
     },
     {
       "title": "What to know before giving personal AI agents access to your data or money",
@@ -64,15 +80,7 @@
       "source": "CNBC",
       "published_at": "2026-12-31T17:00:01Z",
       "image": null,
-      "score": 12.12
-    },
-    {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T04:51:27Z",
-      "image": null,
-      "score": 10.0
+      "score": 11.4
     },
     {
       "title": "Google says the Gemini hack was material. It hasn’t said why",
